@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep01",
+ "order": 1,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Kursun İlk Günü",
+ "titleAr": "أول يوم في الدورة",
+ "durationSeconds": 827.63,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19307897,
+   "sha256": "b3ae8dc8de09692e453f68d4df3dd20fe68585eaea988aa4992ebe4c253540c7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13311937,
+   "sha256": "a5e025a7da0dc46a74448177b6710da7dd7de35535f65e8a9c75ff6b8f26f0e5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10683448,
+   "sha256": "3c4f92abe182bcfce67f2921ee79246a9e9875f3cf71d0a3a0cf962cfac7bd1c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "6ef610a3",
+  "prefix": "tr-b1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 19424,
+ "arVttSha256": "2bfc5e6a3c4f2e707461375aa15b977e87d7663bb08f0b48edab61d51e998d5a",
+ "arabicLatinLines": []
+}

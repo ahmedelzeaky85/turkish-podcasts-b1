@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep02",
+ "order": 2,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Toplantı",
+ "titleAr": "الاجتماع",
+ "durationSeconds": 860.02,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19947886,
+   "sha256": "1e923385da2fc5730c5aa12deaf869654c79bd78e16ed5ab5b0a4bb2360c227f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13763569,
+   "sha256": "08df4c45a2f5db664cc7f7c595f090a25452bbb0365366853ae94baaec8f1907"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11086185,
+   "sha256": "312228df13759e2f5bf01fab56fb7c07d4bdd7161b72e5204b3709c94a7a4a5e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "46aa519e",
+  "prefix": "tr-b1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 19576,
+ "arVttSha256": "0ea5882b0cdc0a9508b74bb43a533da0b1d7140b7b1d5915b0205727b3c037fc",
+ "arabicLatinLines": []
+}
