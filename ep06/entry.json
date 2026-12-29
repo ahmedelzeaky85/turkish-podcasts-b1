@@ -1,0 +1,1610 @@
+{
+ "id": "tr-b1-ep06",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 6,
+ "titleEn": "Teori Sınavı",
+ "titleAr": "الاختبار النظري",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 812.97,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.16
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, üçüncü seviye, altıncı bölüm.",
+   "ar": "هذا هو المستوى المتوسط الأول، الحلقة السادسة.",
+   "start": 7.51,
+   "end": 10.99
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Teori Sınavı» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «الاختبار النظري».",
+   "start": 11.34,
+   "end": 15.1
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Kerem sınava giriyor, sonucu bekliyor ve öğrendiğini anlatıyor.",
+   "ar": "يدخل كريم الاختبار، وينتظر النتيجة، ويحكي ما تعلّمه.",
+   "start": 15.45,
+   "end": 21.77
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Sınav günü, sorular ve sonuç: hepsi bu bölümde.",
+   "ar": "يوم الاختبار، والأسئلة، والنتيجة: كل ذلك في هذه الحلقة.",
+   "start": 22.12,
+   "end": 26.8
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.15,
+   "end": 29.39
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 29.74,
+   "end": 36.42
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 36.77,
+   "end": 43.45
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 43.8,
+   "end": 49.56
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.56,
+   "end": 52.96
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: sınav sabahı.",
+   "ar": "الجزء الأولى: صباح الاختبار.",
+   "start": 53.96,
+   "end": 56.64
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Sınav sabahı kaçta kalktın?",
+   "ar": "في أي ساعة استيقظت صباح الاختبار؟",
+   "start": 56.99,
+   "end": 59.63
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Yedide kalktım. Normalde yedide kalkmam.",
+   "ar": "استيقظت في السابعة. عادةً لا أستيقظ في السابعة.",
+   "start": 59.98,
+   "end": 63.26
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Kahvaltı yaptın mı?",
+   "ar": "هل أفطرت؟",
+   "start": 63.61,
+   "end": 65.65
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Yaptım. Ama fazla yemedim, midem bulanmasın diye.",
+   "ar": "أفطرت. لكنني لم آكل كثيراً حتى لا يغثي نفسي.",
+   "start": 66.0,
+   "end": 69.92
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "İyi düşünmüşsün.",
+   "ar": "أحسنت التفكير.",
+   "start": 70.27,
+   "end": 71.75
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Yanıma kimlik, kalem ve su aldım.",
+   "ar": "أخذت معي الهوية وقلماً وماءً.",
+   "start": 72.1,
+   "end": 75.78
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Kalem gerekiyor mu?",
+   "ar": "هل يُحتاج القلم؟",
+   "start": 76.13,
+   "end": 77.89
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Bilgisayarda yapılıyor ama yine de kalem istiyorlar.",
+   "ar": "يُجرى على الحاسوب لكنهم يطلبون قلماً على أي حال.",
+   "start": 78.24,
+   "end": 81.56
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Salona kaçta girdin?",
+   "ar": "في أي ساعة دخلت القاعة؟",
+   "start": 81.91,
+   "end": 83.87
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Dokuz buçukta. Sınav ondaydı.",
+   "ar": "في التاسعة والنصف. وكان الاختبار في العاشرة.",
+   "start": 84.22,
+   "end": 87.1
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Neden erken girdin?",
+   "ar": "لماذا دخلت مبكراً؟",
+   "start": 87.45,
+   "end": 89.37
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Kimlikler kontrol edildiği için sıra vardı.",
+   "ar": "كان هناك صف لأنهم يفحصون الهويات.",
+   "start": 89.72,
+   "end": 93.12
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Salon kalabalık mıydı?",
+   "ar": "هل كانت القاعة مزدحمة؟",
+   "start": 93.47,
+   "end": 95.47
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Kırk kişi vardı. Herkes kendi masasında oturdu.",
+   "ar": "كان هناك أربعون شخصاً. جلس كل واحد على طاولته.",
+   "start": 95.82,
+   "end": 100.58
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Yanında kim oturdu?",
+   "ar": "من جلس بجانبك؟",
+   "start": 100.93,
+   "end": 103.05
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Genç bir kız oturdu. Çok heyecanlıydı, elleri titriyordu.",
+   "ar": "جلست فتاة شابة. كانت متوترة جداً، ويداها ترتجفان.",
+   "start": 103.4,
+   "end": 108.8
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Sen ona bir şey söyledin mi?",
+   "ar": "هل قلت لها شيئاً؟",
+   "start": 109.15,
+   "end": 111.43
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "«Derin nefes al» dedim. Güldü.",
+   "ar": "قلت: «خذي نفساً عميقاً». فضحكت.",
+   "start": 111.78,
+   "end": 114.86
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Sınav başlamadan önce ne yapıldı?",
+   "ar": "ماذا فعلوا قبل بدء الاختبار؟",
+   "start": 115.21,
+   "end": 118.37
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Kurallar okundu. Telefonlar kapatıldı.",
+   "ar": "قُرئت القواعد. وأُغلقت الهواتف.",
+   "start": 118.72,
+   "end": 122.04
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Telefonu nereye koydunuz?",
+   "ar": "أين وضعتم الهواتف؟",
+   "start": 122.39,
+   "end": 125.03
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Kapının yanındaki dolaba bırakıldı.",
+   "ar": "وُضعت في الخزانة قرب الباب.",
+   "start": 125.38,
+   "end": 128.26
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Sınav kaç dakika sürdü?",
+   "ar": "كم دقيقة استمر الاختبار؟",
+   "start": 128.61,
+   "end": 130.93
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Yirmi beş dakika. Ben yirmi dakikada bitirdim.",
+   "ar": "خمس وعشرون دقيقة. أنهيته في عشرين.",
+   "start": 131.28,
+   "end": 135.24
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Erken bitirmek iyi mi?",
+   "ar": "هل الإنهاء المبكر جيد؟",
+   "start": 135.59,
+   "end": 137.63
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "İyi değil. Son beş dakikada iki cevabı kontrol ettim.",
+   "ar": "ليس جيداً. في الدقائق الخمس الأخيرة راجعت جوابين.",
+   "start": 137.98,
+   "end": 142.22
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Kaç tanesini değiştirdin?",
+   "ar": "كم واحداً غيّرت؟",
+   "start": 142.57,
+   "end": 144.81
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Bir tanesini. İyi ki değiştirdim.",
+   "ar": "واحداً. لحسن الحظ أنني غيّرته.",
+   "start": 145.16,
+   "end": 147.96
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Hangi soru zordu?",
+   "ar": "أي سؤال كان صعباً؟",
+   "start": 148.31,
+   "end": 149.91
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "Kavşak sorusu. İki cevap birbirine çok yakındı.",
+   "ar": "سؤال التقاطع. كان الجوابان متقاربين جداً.",
+   "start": 150.26,
+   "end": 154.3
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Nasıl karar verdin?",
+   "ar": "كيف قررت؟",
+   "start": 154.65,
+   "end": 156.41
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Kuralı hatırladım: sağdan gelen geçer.",
+   "ar": "تذكرت القاعدة: من يأتي من اليمين يعبر.",
+   "start": 156.76,
+   "end": 160.24
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Sonuç ne zaman açıklandı?",
+   "ar": "متى أُعلنت النتيجة؟",
+   "start": 160.59,
+   "end": 162.91
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "en": "Sınav biter bitmez ekranda göründü.",
+   "ar": "بمجرد انتهاء الاختبار ظهرت على الشاشة.",
+   "start": 163.26,
+   "end": 166.22
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 167.22,
+   "end": 169.7
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Sınav sabahı yedide kalktım.",
+   "ar": "استيقظت في السابعة صباح الاختبار.",
+   "start": 170.05,
+   "end": 172.53
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Sınav sabahı yedide kalktım.",
+   "ar": "مرة أخرى: استيقظت في السابعة صباح الاختبار.",
+   "start": 172.88,
+   "end": 177.44
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Yanıma kimlik, kalem ve su aldım.",
+   "ar": "أخذت معي الهوية وقلماً وماءً.",
+   "start": 177.79,
+   "end": 181.63
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Yanıma kimlik, kalem ve su aldım.",
+   "ar": "مرة أخرى: أخذت معي الهوية وقلماً وماءً.",
+   "start": 181.98,
+   "end": 187.22
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Kimlikler kontrol edildiği için sıra vardı.",
+   "ar": "كان هناك صف لأنهم يفحصون الهويات.",
+   "start": 187.57,
+   "end": 190.97
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Kimlikler kontrol edildiği için sıra vardı.",
+   "ar": "مرة أخرى: كان هناك صف لأنهم يفحصون الهويات.",
+   "start": 191.32,
+   "end": 196.28
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Sınav başlamadan önce kurallar okundu.",
+   "ar": "قُرئت القواعد قبل بدء الاختبار.",
+   "start": 196.63,
+   "end": 199.83
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Sınav başlamadan önce kurallar okundu.",
+   "ar": "مرة أخرى: قُرئت القواعد قبل بدء الاختبار.",
+   "start": 200.18,
+   "end": 204.78
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Ben yirmi dakikada bitirdim.",
+   "ar": "أنهيته في عشرين دقيقة.",
+   "start": 205.13,
+   "end": 207.41
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Ben yirmi dakikada bitirdim.",
+   "ar": "مرة أخرى: أنهيته في عشرين دقيقة.",
+   "start": 207.76,
+   "end": 211.84
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Son beş dakikada iki cevabı kontrol ettim.",
+   "ar": "في الدقائق الخمس الأخيرة راجعت جوابين.",
+   "start": 212.19,
+   "end": 216.03
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: Son beş dakikada iki cevabı kontrol ettim.",
+   "ar": "مرة أخرى: في الدقائق الخمس الأخيرة راجعت جوابين.",
+   "start": 216.38,
+   "end": 221.26
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: sonuç.",
+   "ar": "الجزء الثانية: النتيجة.",
+   "start": 222.26,
+   "end": 224.7
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Kaç aldın?",
+   "ar": "كم أخذت؟",
+   "start": 225.05,
+   "end": 226.25
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Seksen beş. Yetmiş geçmek için yeterliydi.",
+   "ar": "خمساً وثمانين. وسبعون كانت كافية للنجاح.",
+   "start": 226.6,
+   "end": 230.52
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Tebrikler! Nasıl hissettin?",
+   "ar": "مبروك! كيف شعرت؟",
+   "start": 230.87,
+   "end": 233.51
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Önce inanmadım. Ekrana iki kez baktım.",
+   "ar": "في البداية لم أصدق. نظرت إلى الشاشة مرتين.",
+   "start": 233.86,
+   "end": 237.54
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Yanlış yaptığın sorular hangileriydi?",
+   "ar": "أي أسئلة أخطأت فيها؟",
+   "start": 237.89,
+   "end": 240.69
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Üç soru yanlış. Biri işaret, biri hız, biri ilk yardım.",
+   "ar": "ثلاثة أسئلة خاطئة. واحد عن العلامات، وواحد عن السرعة، وواحد عن الإسعاف الأولي.",
+   "start": 241.04,
+   "end": 246.44
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "İlk yardım sorusu neydi?",
+   "ar": "ماذا كان سؤال الإسعاف الأولي؟",
+   "start": 246.79,
+   "end": 248.99
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Kazada ilk ne yapılır diye soruyordu.",
+   "ar": "كان يسأل عما يُفعل أولاً في الحادث.",
+   "start": 249.34,
+   "end": 252.78
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Sen ne cevap verdin?",
+   "ar": "بماذا أجبت؟",
+   "start": 253.13,
+   "end": 254.97
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "«Yaralıyı hemen arabadan çıkar» dedim. Doğrusu «önce ortamı güvenli yap» imiş.",
+   "ar": "قلت: «أخرج المصاب من السيارة فوراً». والصحيح: «أمّن المكان أولاً».",
+   "start": 255.32,
+   "end": 262.08
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Bunu bilmek önemli.",
+   "ar": "معرفة هذا مهمة.",
+   "start": 262.43,
+   "end": 264.35
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Önemli. Şimdi öğrendim.",
+   "ar": "مهمة. تعلمتها الآن.",
+   "start": 264.7,
+   "end": 267.34
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Sertifika ne zaman verilecek?",
+   "ar": "متى ستُمنح الشهادة؟",
+   "start": 267.69,
+   "end": 270.13
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Direksiyon sınavını da geçtikten sonra.",
+   "ar": "بعد النجاح في اختبار القيادة أيضاً.",
+   "start": 270.48,
+   "end": 273.44
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Direksiyon sınavı ne zaman?",
+   "ar": "متى اختبار القيادة؟",
+   "start": 273.79,
+   "end": 276.03
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Üç hafta sonra. Önce dört ders daha var.",
+   "ar": "بعد ثلاثة أسابيع. أولاً هناك أربعة دروس أخرى.",
+   "start": 276.38,
+   "end": 280.58
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Hoca sonuçtan memnun mu?",
+   "ar": "هل المدرّب راضٍ عن النتيجة؟",
+   "start": 280.93,
+   "end": 283.17
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Memnun. «İyi bir başlangıç» dedi.",
+   "ar": "راضٍ. قال: «بداية جيدة».",
+   "start": 283.52,
+   "end": 286.68
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Sınavdan sonra ne yaptın?",
+   "ar": "ماذا فعلت بعد الاختبار؟",
+   "start": 287.03,
+   "end": 289.19
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Dışarı çıkıp bir çay içtim. Ellerim hâlâ titriyordu.",
+   "ar": "خرجت وشربت شاياً. كانت يداي لا تزالان ترتجفان.",
+   "start": 289.54,
+   "end": 293.66
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "O kız geçti mi?",
+   "ar": "هل نجحت تلك الفتاة؟",
+   "start": 294.01,
+   "end": 295.65
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Geçti. Yanıma gelip teşekkür etti.",
+   "ar": "نجحت. جاءت إليّ وشكرتني.",
+   "start": 296.0,
+   "end": 299.72
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Ne için?",
+   "ar": "على ماذا؟",
+   "start": 300.07,
+   "end": 301.27
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Nefes tavsiyesi için.",
+   "ar": "على نصيحة النفس العميق.",
+   "start": 301.62,
+   "end": 303.54
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Küçük bir söz işe yaramış.",
+   "ar": "كلمة صغيرة أفادت.",
+   "start": 303.89,
+   "end": 306.41
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Yaradı. Demek ki insan sadece kendi işine bakmamalı.",
+   "ar": "أفادت. إذن لا ينبغي أن ينظر المرء إلى عمله فقط.",
+   "start": 306.76,
+   "end": 311.36
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Doğru.",
+   "ar": "صحيح.",
+   "start": 311.71,
+   "end": 312.79
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Bir şey daha oldu.",
+   "ar": "حدث أمر آخر أيضاً.",
+   "start": 313.14,
+   "end": 314.82
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Ne?",
+   "ar": "ماذا؟",
+   "start": 315.17,
+   "end": 316.17
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Sınav çıkışında bir adam beni durdurdu.",
+   "ar": "عند خروجي من الاختبار أوقفني رجل.",
+   "start": 316.52,
+   "end": 319.44
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Ne istedi?",
+   "ar": "ماذا أراد؟",
+   "start": 319.79,
+   "end": 320.99
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Kursun başka bir şubesi varmış, oraya çağırdı.",
+   "ar": "قال إن للدورة فرعاً آخر ودعاني إليه.",
+   "start": 321.34,
+   "end": 324.78
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Ne dedin?",
+   "ar": "ماذا قلت؟",
+   "start": 325.13,
+   "end": 326.29
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "«Ben memnunum» dedim ve ayrıldım.",
+   "ar": "قلت: «أنا راضٍ» وانصرفت.",
+   "start": 326.64,
+   "end": 329.4
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 330.4,
+   "end": 333.08
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Seksen beş aldım. Yetmiş geçmek için yeterliydi.",
+   "ar": "أخذت خمساً وثمانين. وسبعون كانت كافية للنجاح.",
+   "start": 333.43,
+   "end": 337.55
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: Seksen beş aldım. Yetmiş geçmek için yeterliydi.",
+   "ar": "مرة أخرى: أخذت خمساً وثمانين. وسبعون كانت كافية للنجاح.",
+   "start": 337.9,
+   "end": 343.62
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Üç soru yanlış: işaret, hız ve ilk yardım.",
+   "ar": "ثلاثة أسئلة خاطئة: العلامات، والسرعة، والإسعاف الأولي.",
+   "start": 343.97,
+   "end": 348.61
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç soru yanlış: işaret, hız ve ilk yardım.",
+   "ar": "مرة أخرى: ثلاثة أسئلة خاطئة: العلامات، والسرعة، والإسعاف الأولي.",
+   "start": 348.96,
+   "end": 354.6
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Kazada önce ortam güvenli yapılır.",
+   "ar": "في الحادث يُؤمَّن المكان أولاً.",
+   "start": 354.95,
+   "end": 358.07
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Kazada önce ortam güvenli yapılır.",
+   "ar": "مرة أخرى: في الحادث يُؤمَّن المكان أولاً.",
+   "start": 358.42,
+   "end": 363.02
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Sertifika, direksiyon sınavından sonra verilecek.",
+   "ar": "الشهادة ستُمنح بعد اختبار القيادة.",
+   "start": 363.37,
+   "end": 367.33
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: Sertifika, direksiyon sınavından sonra verilecek.",
+   "ar": "مرة أخرى: الشهادة ستُمنح بعد اختبار القيادة.",
+   "start": 367.68,
+   "end": 373.32
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "«İyi bir başlangıç» dedi.",
+   "ar": "قال: «بداية جيدة».",
+   "start": 373.67,
+   "end": 375.99
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: «İyi bir başlangıç» dedi.",
+   "ar": "مرة أخرى: قال: «بداية جيدة».",
+   "start": 376.34,
+   "end": 379.46
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "İnsan sadece kendi işine bakmamalı.",
+   "ar": "لا ينبغي أن ينظر المرء إلى عمله فقط.",
+   "start": 379.81,
+   "end": 383.25
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: İnsan sadece kendi işine bakmamalı.",
+   "ar": "مرة أخرى: لا ينبغي أن ينظر المرء إلى عمله فقط.",
+   "start": 383.6,
+   "end": 388.28
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: akşam.",
+   "ar": "الجزء الثالثة: المساء.",
+   "start": 389.28,
+   "end": 391.84
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Akşam eve gelince ne yaptın?",
+   "ar": "ماذا فعلت حين عدت إلى البيت مساءً؟",
+   "start": 392.19,
+   "end": 394.67
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Duş aldım, sonra yemek yedik.",
+   "ar": "استحممت، ثم أكلنا.",
+   "start": 395.02,
+   "end": 397.82
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Yorgun muydun?",
+   "ar": "هل كنت متعباً؟",
+   "start": 398.17,
+   "end": 399.77
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Çok yorgundum. Ama uyuyamadım.",
+   "ar": "كنت متعباً جداً. لكنني لم أستطع النوم.",
+   "start": 400.12,
+   "end": 403.4
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 403.75,
+   "end": 404.79
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Heyecan geçmemişti.",
+   "ar": "لم يذهب التوتر.",
+   "start": 405.14,
+   "end": 407.18
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Ne yaptın?",
+   "ar": "ماذا فعلت؟",
+   "start": 407.53,
+   "end": 408.81
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Kitabı açıp yanlış yaptığım sorulara baktım.",
+   "ar": "فتحت الكتاب ونظرت إلى الأسئلة التي أخطأت فيها.",
+   "start": 409.16,
+   "end": 412.56
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bu iyi bir fikir mi?",
+   "ar": "هل هذه فكرة جيدة؟",
+   "start": 412.91,
+   "end": 414.83
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "İyi fikir. Hatayı görmek insanı rahatlatıyor.",
+   "ar": "فكرة جيدة. رؤية الخطأ تريح الإنسان.",
+   "start": 415.18,
+   "end": 419.06
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Kaç dakika çalıştın?",
+   "ar": "كم دقيقة درست؟",
+   "start": 419.41,
+   "end": 421.33
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Yarım saat. Sonra uyudum.",
+   "ar": "نصف ساعة. ثم نمت.",
+   "start": 421.68,
+   "end": 424.28
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Sabah nasıl kalktın?",
+   "ar": "كيف استيقظت صباحاً؟",
+   "start": 424.63,
+   "end": 426.43
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Rahat kalktım. Artık sınav yok.",
+   "ar": "استيقظت مرتاحاً. لم يبقَ اختبار.",
+   "start": 426.78,
+   "end": 429.62
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Direksiyon sınavı var ama.",
+   "ar": "لكن هناك اختبار القيادة.",
+   "start": 429.97,
+   "end": 432.05
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Var. Ama o başka bir şey. Arabada hoca yanımda olacak.",
+   "ar": "نعم. لكنه شيء آخر. في السيارة سيكون المدرّب بجانبي.",
+   "start": 432.4,
+   "end": 436.64
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Yine de hazırlanmalısın.",
+   "ar": "على أي حال يجب أن تستعد.",
+   "start": 436.99,
+   "end": 439.11
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Hazırlanacağım. Bu hafta dört ders var.",
+   "ar": "سأستعد. هذا الأسبوع أربعة دروس.",
+   "start": 439.46,
+   "end": 442.9
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Her dersten sonra not alıyor musun?",
+   "ar": "هل تدوّن ملاحظات بعد كل درس؟",
+   "start": 443.25,
+   "end": 446.37
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Alıyorum. Küçük bir defterim var.",
+   "ar": "أدوّن. لدي دفتر صغير.",
+   "start": 446.72,
+   "end": 449.76
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Neler yazıyorsun?",
+   "ar": "ماذا تكتب فيه؟",
+   "start": 450.11,
+   "end": 451.95
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Hatalarımı yazıyorum. Sonra eve gelince okuyorum.",
+   "ar": "أكتب أخطائي. ثم أقرأها حين أعود إلى البيت.",
+   "start": 452.3,
+   "end": 456.34
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bu yöntem işe yarıyor mu?",
+   "ar": "هل تفيد هذه الطريقة؟",
+   "start": 456.69,
+   "end": 459.01
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "Yarıyor. Aynı hatayı iki kez yapmıyorum.",
+   "ar": "تفيد. لا أرتكب الخطأ نفسه مرتين.",
+   "start": 459.36,
+   "end": 463.16
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Ben de bir defter tutmalıydım.",
+   "ar": "كان يجب أن أدوّن دفتراً أنا أيضاً.",
+   "start": 463.51,
+   "end": 465.95
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Şimdi başla. Geç değil.",
+   "ar": "ابدئي الآن. ليس متأخراً.",
+   "start": 466.3,
+   "end": 468.9
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Yarın başlıyorum.",
+   "ar": "سأبدأ غداً.",
+   "start": 469.25,
+   "end": 470.97
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Yarın direksiyon dersi var. Akşam sana anlatırım.",
+   "ar": "غداً درس القيادة. سأحكيه لك مساءً.",
+   "start": 471.32,
+   "end": 474.76
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 475.76,
+   "end": 478.52
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Duş aldım, sonra yemek yedik.",
+   "ar": "استحممت، ثم أكلنا.",
+   "start": 478.87,
+   "end": 482.03
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Bir daha: Duş aldım, sonra yemek yedik.",
+   "ar": "مرة أخرى: استحممت، ثم أكلنا.",
+   "start": 482.38,
+   "end": 487.02
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Yorgundum ama heyecan geçmemişti.",
+   "ar": "كنت متعباً لكن التوتر لم يذهب.",
+   "start": 487.37,
+   "end": 490.61
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Yorgundum ama heyecan geçmemişti.",
+   "ar": "مرة أخرى: كنت متعباً لكن التوتر لم يذهب.",
+   "start": 490.96,
+   "end": 495.16
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Yanlış yaptığım sorulara baktım.",
+   "ar": "نظرت إلى الأسئلة التي أخطأت فيها.",
+   "start": 495.51,
+   "end": 498.07
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Yanlış yaptığım sorulara baktım.",
+   "ar": "مرة أخرى: نظرت إلى الأسئلة التي أخطأت فيها.",
+   "start": 498.42,
+   "end": 502.58
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Hatalarımı deftere yazıyorum.",
+   "ar": "أكتب أخطائي في الدفتر.",
+   "start": 502.93,
+   "end": 505.29
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bir daha: Hatalarımı deftere yazıyorum.",
+   "ar": "مرة أخرى: أكتب أخطائي في الدفتر.",
+   "start": 505.64,
+   "end": 509.52
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Aynı hatayı iki kez yapmıyorum.",
+   "ar": "لا أرتكب الخطأ نفسه مرتين.",
+   "start": 509.87,
+   "end": 512.79
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir daha: Aynı hatayı iki kez yapmıyorum.",
+   "ar": "مرة أخرى: لا أرتكب الخطأ نفسه مرتين.",
+   "start": 513.14,
+   "end": 516.98
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Bu hafta dört direksiyon dersi var.",
+   "ar": "هذا الأسبوع أربعة دروس قيادة.",
+   "start": 517.33,
+   "end": 520.09
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Bir daha: Bu hafta dört direksiyon dersi var.",
+   "ar": "مرة أخرى: هذا الأسبوع أربعة دروس قيادة.",
+   "start": 520.44,
+   "end": 524.76
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 525.76,
+   "end": 527.6
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "teori sınavı: yazılı sınav.",
+   "ar": "الاختبار النظري: الاختبار الكتابي.",
+   "start": 527.95,
+   "end": 530.71
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "kimlik: kişiyi tanıtan belge.",
+   "ar": "الهوية: الوثيقة التي تعرّف بالشخص.",
+   "start": 531.06,
+   "end": 533.9
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "kural: uyulması gereken yol.",
+   "ar": "القاعدة: الطريق الذي يجب اتباعه.",
+   "start": 534.25,
+   "end": 537.21
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "kavşak: yolların birleştiği yer.",
+   "ar": "التقاطع: مكان التقاء الطرق.",
+   "start": 537.56,
+   "end": 541.0
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "hız: bir şeyin gitme çabukluğu.",
+   "ar": "السرعة: سرعة سير الشيء.",
+   "start": 541.35,
+   "end": 544.67
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "ilk yardım: kazada ilk müdahale.",
+   "ar": "الإسعاف الأولي: التدخل الأول في الحادث.",
+   "start": 545.02,
+   "end": 548.54
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "sonuç: işin sonunda çıkan şey.",
+   "ar": "النتيجة: ما يخرج في نهاية العمل.",
+   "start": 548.89,
+   "end": 552.13
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "yöntem: bir işi yapma yolu.",
+   "ar": "الطريقة: سبيل إنجاز عمل.",
+   "start": 552.48,
+   "end": 555.44
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 556.44,
+   "end": 560.8
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sınav sabahı yedide kalktım.",
+   "ar": "كرّروا: استيقظت في السابعة صباح الاختبار.",
+   "start": 564.8,
+   "end": 568.88
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kimlikler kontrol edildiği için sıra vardı.",
+   "ar": "كرّروا: كان هناك صف لأنهم يفحصون الهويات.",
+   "start": 572.88,
+   "end": 577.92
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sınav başlamadan önce kurallar okundu.",
+   "ar": "كرّروا: قُرئت القواعد قبل بدء الاختبار.",
+   "start": 581.92,
+   "end": 586.56
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Son beş dakikada iki cevabı kontrol ettim.",
+   "ar": "كرّروا: في الدقائق الخمس الأخيرة راجعت جوابين.",
+   "start": 590.56,
+   "end": 595.76
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Seksen beş aldım, yetmiş geçmek için yeterliydi.",
+   "ar": "كرّروا: أخذت خمساً وثمانين، وسبعون كانت كافية للنجاح.",
+   "start": 599.76,
+   "end": 605.32
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kazada önce ortam güvenli yapılır.",
+   "ar": "كرّروا: في الحادث يُؤمَّن المكان أولاً.",
+   "start": 609.32,
+   "end": 613.88
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sertifika, direksiyon sınavından sonra verilecek.",
+   "ar": "كرّروا: الشهادة ستُمنح بعد اختبار القيادة.",
+   "start": 617.88,
+   "end": 623.4
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Hatalarımı deftere yazıyorum.",
+   "ar": "كرّروا: أكتب أخطائي في الدفتر.",
+   "start": 627.4,
+   "end": 631.76
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Aynı hatayı iki kez yapmıyorum.",
+   "ar": "كرّروا: لا أرتكب الخطأ نفسه مرتين.",
+   "start": 635.76,
+   "end": 640.48
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İnsan sadece kendi işine bakmamalı.",
+   "ar": "كرّروا: لا ينبغي أن ينظر المرء إلى عمله فقط.",
+   "start": 644.48,
+   "end": 649.52
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 650.52,
+   "end": 654.24
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Kerem sınav sabahı ne yaptı?",
+   "ar": "ماذا فعل كريم صباح الاختبار؟",
+   "start": 654.59,
+   "end": 657.35
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Cevap: yedide kalktı, kahvaltı yaptı ve dokuz buçukta salona girdi.",
+   "ar": "الجواب: استيقظ في السابعة، وأفطر، ودخل القاعة في التاسعة والنصف.",
+   "start": 657.7,
+   "end": 664.1
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Sınav neden bilgisayarda yapılıyor?",
+   "ar": "لماذا يُجرى الاختبار على الحاسوب؟",
+   "start": 664.45,
+   "end": 667.21
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü sonuç sınav biter bitmez ekranda görünüyor.",
+   "ar": "الجواب: لأن النتيجة تظهر على الشاشة بمجرد انتهاء الاختبار.",
+   "start": 667.56,
+   "end": 673.08
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Kerem kaç aldı?",
+   "ar": "كم أخذ كريم؟",
+   "start": 673.43,
+   "end": 675.07
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Cevap: seksen beş aldı.",
+   "ar": "الجواب: أخذ خمساً وثمانين.",
+   "start": 675.42,
+   "end": 677.7
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Hangi soruları yanlış yaptı?",
+   "ar": "أي أسئلة أخطأ فيها؟",
+   "start": 678.05,
+   "end": 680.41
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Cevap: işaret, hız ve ilk yardım sorularını yanlış yaptı.",
+   "ar": "الجواب: أخطأ في أسئلة العلامات والسرعة والإسعاف الأولي.",
+   "start": 680.76,
+   "end": 686.76
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Sertifika ne zaman verilecek?",
+   "ar": "متى ستُمنح الشهادة؟",
+   "start": 687.11,
+   "end": 689.75
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Cevap: direksiyon sınavından sonra verilecek.",
+   "ar": "الجواب: ستُمنح بعد اختبار القيادة.",
+   "start": 690.1,
+   "end": 694.1
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 695.1,
+   "end": 697.5
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: sınavdan önce yaptığınız üç şeyi anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: اذكروا ثلاثة أشياء تفعلونها قبل الاختبار. الآن دوركم.",
+   "start": 703.5,
+   "end": 710.06
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir sonucu aktarın. «...mış» kalıbını kullanın. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: انقلوا نتيجة بصيغة النقل. الآن دوركم.",
+   "start": 716.06,
+   "end": 723.46
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir hatanızı ve düzeltmenizi anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: احكوا خطأً لكم وكيف صححتموه. الآن دوركم.",
+   "start": 729.46,
+   "end": 735.62
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bir sınava nasıl hazırlandığınızı üç cümleyle anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: اشرحوا في ثلاث جمل كيف تستعدون لاختبار. الآن دوركم.",
+   "start": 741.62,
+   "end": 749.7
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Bugün «Teori Sınavı» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «الاختبار النظري».",
+   "start": 750.05,
+   "end": 753.25
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Kerem sınava girdi, seksen beş aldı ve hatasını öğrendi.",
+   "ar": "دخل كريم الاختبار، وأخذ خمساً وثمانين، وتعلّم من خطئه.",
+   "start": 753.6,
+   "end": 759.64
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Sınav bilgiyi ölçer, hata ise neyi öğrenmen gerektiğini söyler.",
+   "ar": "الاختبار يقيس المعرفة، والخطأ يقول لك ما يجب أن تتعلمه.",
+   "start": 759.99,
+   "end": 765.51
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Sırada direksiyon sınavı var.",
+   "ar": "التالي اختبار القيادة.",
+   "start": 765.86,
+   "end": 768.5
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Kerem ilk kez şehirler arası yola çıkıyor.",
+   "ar": "في الحلقة القادمة يخرج كريم أول مرة إلى طريق بين المدن.",
+   "start": 768.85,
+   "end": 773.53
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, üçüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الأول.",
+   "start": 773.88,
+   "end": 778.52
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 778.87,
+   "end": 782.79
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 783.14,
+   "end": 789.1
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 789.45,
+   "end": 793.65
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 794.0,
+   "end": 798.56
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 798.91,
+   "end": 804.75
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 805.1,
+   "end": 809.1
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 809.45,
+   "end": 812.97
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "fa10383d",
+  "prefix": "tr-b1-ep06"
+ }
+}

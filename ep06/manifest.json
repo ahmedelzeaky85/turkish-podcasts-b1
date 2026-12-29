@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep06",
+ "order": 6,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Teori Sınavı",
+ "titleAr": "الاختبار النظري",
+ "durationSeconds": 812.97,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18861311,
+   "sha256": "d8d633037be3a77ce2d3693da5ae2b702cdff794e310d564f6a8e21dee65d8b4"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12957427,
+   "sha256": "7bdaef27476fdf494a9fe0d23ed4f1e23ec2564584f3117bd8f887c1e44a682e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10418721,
+   "sha256": "6117030a1ee862a6cdbcf2eeeec4b7df4705c007254dac5d075142ab4a703c58"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "fa10383d",
+  "prefix": "tr-b1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 18766,
+ "arVttSha256": "d10621dea1b0ba126ea4e212429d45255829295d561c73c9677bda051924dde5",
+ "arabicLatinLines": []
+}
