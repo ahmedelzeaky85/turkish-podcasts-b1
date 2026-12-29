@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep05",
+ "order": 5,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Ehliyet",
+ "titleAr": "رخصة القيادة",
+ "durationSeconds": 872.14,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20340105,
+   "sha256": "2853f859c670dc392c7bb95881c9b691c6bb7fc643e8aa37eed1192467ce4d99"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13998473,
+   "sha256": "9870195763ec92740e1323c473e4d876d2452aa0a1012f62e9581f810ed84765"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11366888,
+   "sha256": "264a872d5894616f93a18193ad30ca5fbaa212bb0258f41dfad5838e561b6a57"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 212,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 212,
+  "ver": "027f0145",
+  "prefix": "tr-b1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 20382,
+ "arVttSha256": "73ee0294b3868b8a854062dbce47a5298f3ec0aeae80b3f525a97ec5a488315d",
+ "arabicLatinLines": []
+}

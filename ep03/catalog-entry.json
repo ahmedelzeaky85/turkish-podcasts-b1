@@ -1,0 +1,1648 @@
+{
+ "id": "tr-b1-ep03",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 3,
+ "titleEn": "Tutanak",
+ "titleAr": "المحضر",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 841.71,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/720.mp4",
+   "bytes": 19517731,
+   "producerVerified": false,
+   "sha256": "366ed8f5cf9960e3eff5a8f7b05344f2469442c586f60e8cebc28a104e923e47"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/480.mp4",
+   "bytes": 13445623,
+   "producerVerified": false,
+   "sha256": "017a5e1aa8e06569be899ed09dfd53c225fad82279448f047a7532d4fab4454a"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/240.mp4",
+   "bytes": 10851472,
+   "producerVerified": false,
+   "sha256": "0bbc53cfb64f532243c4a228afc5968e754577a5a342b8d6c0f15d273d73b61b"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/ep03.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.28
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, üçüncü seviye, üçüncü bölüm.",
+   "ar": "هذا هو المستوى المتوسط الأول، الحلقة الثالثة.",
+   "start": 7.63,
+   "end": 10.83
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Tutanak» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «المحضر».",
+   "start": 11.18,
+   "end": 14.54
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Kerem toplantı tutanağını yazıyor. Bir cümle iş yerinde tartışma başlatıyor.",
+   "ar": "يكتب كريم محضر الاجتماع. وجملة واحدة تُشعل خلافاً في مكان العمل.",
+   "start": 14.89,
+   "end": 21.29
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Bir tutanağın nasıl yazıldığını ve nasıl düzeltildiğini duyacaksınız.",
+   "ar": "ستسمعون كيف يُكتب المحضر وكيف يُصحَّح.",
+   "start": 21.64,
+   "end": 26.68
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.03,
+   "end": 29.51
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 29.86,
+   "end": 36.62
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 36.97,
+   "end": 43.93
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.28,
+   "end": 50.24
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.24,
+   "end": 53.64
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: yazma.",
+   "ar": "الجزء الأولى: الكتابة.",
+   "start": 54.64,
+   "end": 57.08
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Tutanağı yazmaya ne zaman başladın?",
+   "ar": "متى بدأت كتابة المحضر؟",
+   "start": 57.43,
+   "end": 60.39
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Toplantı bittikten hemen sonra başladım.",
+   "ar": "بدأت مباشرة بعد انتهاء الاجتماع.",
+   "start": 60.74,
+   "end": 64.1
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Neden hemen?",
+   "ar": "لماذا مباشرة؟",
+   "start": 64.45,
+   "end": 65.97
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Çünkü unutulmadan yazılması gerekiyor.",
+   "ar": "لأنه يجب أن يُكتب قبل أن يُنسى.",
+   "start": 66.32,
+   "end": 69.76
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Kaç sayfa oldu?",
+   "ar": "كم صفحة صار؟",
+   "start": 70.11,
+   "end": 71.91
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Bir buçuk sayfa. Üç başlık var.",
+   "ar": "صفحة ونصف. وفيه ثلاثة عناوين.",
+   "start": 72.26,
+   "end": 75.1
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Başlıkları oku.",
+   "ar": "اقرأ لي العناوين.",
+   "start": 75.45,
+   "end": 77.01
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Gündem, konuşmalar, kararlar.",
+   "ar": "جدول الأعمال، والكلام، والقرارات.",
+   "start": 77.36,
+   "end": 80.84
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Gündem bölümüne ne yazdın?",
+   "ar": "ماذا كتبت في قسم جدول الأعمال؟",
+   "start": 81.19,
+   "end": 83.43
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "İki madde yazdım: geciken sipariş ve yeni çalışma saatleri.",
+   "ar": "كتبت بندين: الطلب المتأخر وساعات العمل الجديدة.",
+   "start": 83.78,
+   "end": 89.02
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Konuşmalar bölümü uzun mu?",
+   "ar": "هل قسم الكلام طويل؟",
+   "start": 89.37,
+   "end": 91.73
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "En uzun bölüm o. Ama herkesin sözü kısaltıldı.",
+   "ar": "هو أطول قسم. لكن كلام كل واحد اختُصر.",
+   "start": 92.08,
+   "end": 96.2
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Kimin sözü en uzun?",
+   "ar": "كلام من الأطول؟",
+   "start": 96.55,
+   "end": 98.79
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Depo sorumlusunun sözü. Çünkü olayı o anlattı.",
+   "ar": "كلام مسؤول المخزن. لأنه هو من شرح ما حدث.",
+   "start": 99.14,
+   "end": 102.9
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Kendi sözünü de yazdın mı?",
+   "ar": "هل كتبت كلامك أنت أيضاً؟",
+   "start": 103.25,
+   "end": 105.69
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Yazdım. «Cevabın yazılı verilmesi önerildi» diye yazdım.",
+   "ar": "كتبت. كتبت: «اقتُرح أن يُعطى الجواب كتابةً».",
+   "start": 106.04,
+   "end": 111.0
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Adın geçiyor mu?",
+   "ar": "هل يُذكر اسمك؟",
+   "start": 111.35,
+   "end": 112.83
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Hayır. Tutanakta isim değil, öneri yazılır.",
+   "ar": "لا. في المحضر تُكتب الفكرة لا الاسم.",
+   "start": 113.18,
+   "end": 117.1
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Bu iyi bir kural.",
+   "ar": "هذه قاعدة جيدة.",
+   "start": 117.45,
+   "end": 119.17
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "İyi ama bazen sorun oluyor.",
+   "ar": "جيدة لكنها تصير مشكلة أحياناً.",
+   "start": 119.52,
+   "end": 122.4
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Nasıl?",
+   "ar": "كيف؟",
+   "start": 122.75,
+   "end": 123.95
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Sonra herkes «ben söylemiştim» diyor.",
+   "ar": "بعدها يقول الجميع: «أنا قلت ذلك».",
+   "start": 124.3,
+   "end": 127.06
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Kararlar bölümüne ne yazdın?",
+   "ar": "ماذا كتبت في قسم القرارات؟",
+   "start": 127.41,
+   "end": 129.73
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "«Karar ertelendi» yazdım. Bir de yeni saatlerin önerildiğini yazdım.",
+   "ar": "كتبت: «أُجّل القرار». وكتبت أيضاً أن الساعات الجديدة اقتُرحت.",
+   "start": 130.08,
+   "end": 134.96
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Yazıyı kime verdin?",
+   "ar": "لمن أعطيت النص؟",
+   "start": 135.31,
+   "end": 137.03
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Müdüre verdim. Öğleden sonra okudu.",
+   "ar": "أعطيته للمدير. قرأه بعد الظهر.",
+   "start": 137.38,
+   "end": 140.3
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Beğendi mi?",
+   "ar": "هل أعجبه؟",
+   "start": 140.65,
+   "end": 141.89
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Beğendi ama bir cümleyi düzeltti.",
+   "ar": "أعجبه لكنه صحّح جملة.",
+   "start": 142.24,
+   "end": 145.4
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Hangi cümleyi?",
+   "ar": "أي جملة؟",
+   "start": 145.75,
+   "end": 147.23
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "«Kimse konuşmadı» cümlesini.",
+   "ar": "جملة «لم يتكلم أحد».",
+   "start": 147.58,
+   "end": 150.14
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 150.49,
+   "end": 151.57
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Çünkü o cümle birini suçluyor gibi okunuyor.",
+   "ar": "لأن تلك الجملة تُقرأ كأنها تتهم أحداً.",
+   "start": 151.92,
+   "end": 155.52
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Ne yazdı yerine?",
+   "ar": "ماذا كتب بدلاً منها؟",
+   "start": 155.87,
+   "end": 157.91
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "en": "«Kısa bir sessizlik oldu» yazdı.",
+   "ar": "كتب: «حدث صمت قصير».",
+   "start": 158.26,
+   "end": 161.42
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 162.42,
+   "end": 165.3
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Tutanak toplantı bittikten hemen sonra yazılır.",
+   "ar": "يُكتب المحضر مباشرة بعد انتهاء الاجتماع.",
+   "start": 165.65,
+   "end": 169.53
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Tutanak toplantı bittikten hemen sonra yazılır.",
+   "ar": "مرة أخرى: يُكتب المحضر مباشرة بعد انتهاء الاجتماع.",
+   "start": 169.88,
+   "end": 175.12
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Tutanakta isim değil, öneri yazılır.",
+   "ar": "في المحضر تُكتب الفكرة لا الاسم.",
+   "start": 175.47,
+   "end": 178.59
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Tutanakta isim değil, öneri yazılır.",
+   "ar": "مرة أخرى: في المحضر تُكتب الفكرة لا الاسم.",
+   "start": 178.94,
+   "end": 183.38
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Konuşmalar bölümü en uzun bölümdür.",
+   "ar": "قسم الكلام هو أطول الأقسام.",
+   "start": 183.73,
+   "end": 187.29
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Konuşmalar bölümü en uzun bölümdür.",
+   "ar": "مرة أخرى: قسم الكلام هو أطول الأقسام.",
+   "start": 187.64,
+   "end": 192.6
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "«Karar ertelendi» diye yazdım.",
+   "ar": "كتبت: «أُجّل القرار».",
+   "start": 192.95,
+   "end": 196.11
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: «Karar ertelendi» diye yazdım.",
+   "ar": "مرة أخرى: كتبت: «أُجّل القرار».",
+   "start": 196.46,
+   "end": 200.26
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Müdür bir cümleyi düzeltti.",
+   "ar": "صحّح المدير جملة واحدة.",
+   "start": 200.61,
+   "end": 203.25
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Müdür bir cümleyi düzeltti.",
+   "ar": "مرة أخرى: صحّح المدير جملة واحدة.",
+   "start": 203.6,
+   "end": 207.76
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "«Kısa bir sessizlik oldu» yazıldı.",
+   "ar": "كُتب: «حدث صمت قصير».",
+   "start": 208.11,
+   "end": 211.51
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: «Kısa bir sessizlik oldu» yazıldı.",
+   "ar": "مرة أخرى: كُتب: «حدث صمت قصير».",
+   "start": 211.86,
+   "end": 215.94
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: tartışma.",
+   "ar": "الجزء الثانية: الخلاف.",
+   "start": 216.94,
+   "end": 219.3
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Sonra ne oldu?",
+   "ar": "ثم ماذا حدث؟",
+   "start": 219.65,
+   "end": 221.33
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Tutanak dağıtıldı. Satış bölümü itiraz etti.",
+   "ar": "وُزّع المحضر. فاعترض قسم البيع.",
+   "start": 221.68,
+   "end": 225.32
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Neye itiraz etti?",
+   "ar": "على ماذا اعترض؟",
+   "start": 225.67,
+   "end": 227.63
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Yanlış tarihi onların söylemediğini iddia ettiler.",
+   "ar": "ادّعوا أنهم لم يقولوا التاريخ الخاطئ.",
+   "start": 227.98,
+   "end": 232.1
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Ama öyle yazılmamış ki.",
+   "ar": "لكن المحضر لم يكتب ذلك.",
+   "start": 232.45,
+   "end": 234.41
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Yazılmadı. Yine de rahatsız oldular.",
+   "ar": "لم يُكتب. ومع ذلك انزعجوا.",
+   "start": 234.76,
+   "end": 237.92
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 238.27,
+   "end": 239.27
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Çünkü tutanakta «satış bölümü cevap verdi» yazıyor.",
+   "ar": "لأن في المحضر: «أجاب قسم البيع».",
+   "start": 239.62,
+   "end": 243.54
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Bu doğru değil mi?",
+   "ar": "أليس هذا صحيحاً؟",
+   "start": 243.89,
+   "end": 245.89
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Doğru. Ama onlar «biri» yazılmasını istedi.",
+   "ar": "صحيح. لكنهم أرادوا أن يُكتب «أحدهم».",
+   "start": 246.24,
+   "end": 250.16
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Sen ne dedin?",
+   "ar": "ماذا قلت؟",
+   "start": 250.51,
+   "end": 252.27
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "«Bölüm yazılır, kişi yazılmaz» dedim.",
+   "ar": "قلت: «يُكتب القسم، ولا يُكتب الشخص».",
+   "start": 252.62,
+   "end": 256.1
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Kabul ettiler mi?",
+   "ar": "هل قبلوا؟",
+   "start": 256.45,
+   "end": 258.05
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "İlk başta etmediler. Sonra müdür konuştu.",
+   "ar": "لم يقبلوا في البداية. ثم تكلم المدير.",
+   "start": 258.4,
+   "end": 262.0
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Müdür ne dedi?",
+   "ar": "ماذا قال المدير؟",
+   "start": 262.35,
+   "end": 263.75
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "«Tutanak suçlamak için değil, hatırlamak için yazılır» dedi.",
+   "ar": "قال: «المحضر يُكتب للتذكر لا للاتهام».",
+   "start": 264.1,
+   "end": 268.66
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Güzel bir cümle.",
+   "ar": "جملة جميلة.",
+   "start": 269.01,
+   "end": 270.65
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Güzel. Ama sorun bitmedi.",
+   "ar": "جميلة. لكن المشكلة لم تنته.",
+   "start": 271.0,
+   "end": 273.64
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Ne oldu?",
+   "ar": "ماذا حدث؟",
+   "start": 273.99,
+   "end": 275.31
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Ertesi gün müdür beni çağırdı.",
+   "ar": "في اليوم التالي استدعاني المدير.",
+   "start": 275.66,
+   "end": 278.54
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 278.89,
+   "end": 280.01
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Tutanakta bir saat hatası bulmuş.",
+   "ar": "وجد خطأ في وقتٍ ما في المحضر.",
+   "start": 280.36,
+   "end": 283.16
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Nasıl bir hata?",
+   "ar": "أي خطأ؟",
+   "start": 283.51,
+   "end": 285.03
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Toplantı dokuz buçukta başladı, ben dokuza yazmışım.",
+   "ar": "الاجتماع بدأ في التاسعة والنصف، وأنا كتبت التاسعة.",
+   "start": 285.38,
+   "end": 289.22
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Küçük bir hata.",
+   "ar": "خطأ صغير.",
+   "start": 289.57,
+   "end": 291.21
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Küçük ama önemli. Çünkü karar saatine bakılıyor.",
+   "ar": "صغير لكنه مهم. لأنهم ينظرون إلى ساعة القرار.",
+   "start": 291.56,
+   "end": 296.24
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Düzelttin mi?",
+   "ar": "هل صحّحته؟",
+   "start": 296.59,
+   "end": 298.03
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Düzelttim. Yeniden yazıldı ve tekrar dağıtıldı.",
+   "ar": "صحّحته. أُعيدت كتابته ووُزّع مرة أخرى.",
+   "start": 298.38,
+   "end": 302.22
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Herkes memnun mu?",
+   "ar": "هل الجميع راضٍ؟",
+   "start": 302.57,
+   "end": 304.29
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Satış bölümü memnun. Çünkü saat düzeldi.",
+   "ar": "قسم البيع راضٍ. لأن الساعة صُحّحت.",
+   "start": 304.64,
+   "end": 307.92
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Peki sen?",
+   "ar": "وأنت؟",
+   "start": 308.27,
+   "end": 309.67
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Ben de memnunum. Bir daha saati iki kez kontrol edeceğim.",
+   "ar": "أنا أيضاً راضٍ. سأتحقق من الساعة مرتين في المرة القادمة.",
+   "start": 310.02,
+   "end": 314.02
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Bunu ilk günden öğrenmek iyi.",
+   "ar": "من الجيد أن تتعلم هذا من أول يوم.",
+   "start": 314.37,
+   "end": 316.81
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "İyi ama yorucu.",
+   "ar": "جيد لكنه متعب.",
+   "start": 317.16,
+   "end": 319.24
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 320.24,
+   "end": 322.96
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Satış bölümü tutanağa itiraz etti.",
+   "ar": "اعترض قسم البيع على المحضر.",
+   "start": 323.31,
+   "end": 326.71
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: Satış bölümü tutanağa itiraz etti.",
+   "ar": "مرة أخرى: اعترض قسم البيع على المحضر.",
+   "start": 327.06,
+   "end": 333.02
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "«Bölüm yazılır, kişi yazılmaz» dedim.",
+   "ar": "قلت: «يُكتب القسم، ولا يُكتب الشخص».",
+   "start": 333.37,
+   "end": 336.69
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: «Bölüm yazılır, kişi yazılmaz» dedim.",
+   "ar": "مرة أخرى: قلت: «يُكتب القسم، ولا يُكتب الشخص».",
+   "start": 337.04,
+   "end": 341.88
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Tutanak suçlamak için değil, hatırlamak için yazılır.",
+   "ar": "المحضر يُكتب للتذكر لا للاتهام.",
+   "start": 342.23,
+   "end": 346.27
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Tutanak suçlamak için değil, hatırlamak için yazılır.",
+   "ar": "مرة أخرى: المحضر يُكتب للتذكر لا للاتهام.",
+   "start": 346.62,
+   "end": 352.34
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Müdür tutanakta bir saat hatası bulmuş.",
+   "ar": "وجد المدير خطأً في وقتٍ ما في المحضر.",
+   "start": 352.69,
+   "end": 356.45
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: Müdür tutanakta bir saat hatası bulmuş.",
+   "ar": "مرة أخرى: وجد المدير خطأً في وقتٍ ما في المحضر.",
+   "start": 356.8,
+   "end": 362.32
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Yeniden yazıldı ve tekrar dağıtıldı.",
+   "ar": "أُعيدت كتابته ووُزّع مرة أخرى.",
+   "start": 362.67,
+   "end": 366.47
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: Yeniden yazıldı ve tekrar dağıtıldı.",
+   "ar": "مرة أخرى: أُعيدت كتابته ووُزّع مرة أخرى.",
+   "start": 366.82,
+   "end": 371.7
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Bir daha saati iki kez kontrol edeceğim.",
+   "ar": "سأتحقق من الساعة مرتين في المرة القادمة.",
+   "start": 372.05,
+   "end": 375.37
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir daha saati iki kez kontrol edeceğim.",
+   "ar": "مرة أخرى: سأتحقق من الساعة مرتين في المرة القادمة.",
+   "start": 375.72,
+   "end": 380.44
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: ders.",
+   "ar": "الجزء الثالثة: الدرس.",
+   "start": 381.44,
+   "end": 383.64
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Tutanak yazmak sana ne öğretti?",
+   "ar": "ماذا علّمك كتابة المحضر؟",
+   "start": 383.99,
+   "end": 386.63
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Kısa yazmayı öğretti.",
+   "ar": "علّمني الإيجاز.",
+   "start": 386.98,
+   "end": 388.98
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Başka?",
+   "ar": "ماذا أيضاً؟",
+   "start": 389.33,
+   "end": 390.45
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Saatleri ve isimleri kontrol etmeyi öğretti.",
+   "ar": "علّمني التحقق من الساعات والأسماء.",
+   "start": 390.8,
+   "end": 395.2
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir de ne öğrendin?",
+   "ar": "وماذا تعلمت أيضاً؟",
+   "start": 395.55,
+   "end": 397.47
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Suçlamadan yazmayı öğrendim.",
+   "ar": "تعلمت أن أكتب دون اتهام.",
+   "start": 397.82,
+   "end": 400.86
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bu zor bir şey.",
+   "ar": "هذا شيء صعب.",
+   "start": 401.21,
+   "end": 403.01
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Zor. Ama müdürün verdiği örnek işe yaradı.",
+   "ar": "صعب. لكن النموذج الذي أعطاني المدير أفاد.",
+   "start": 403.36,
+   "end": 407.04
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Örnekte ne vardı?",
+   "ar": "ماذا كان في النموذج؟",
+   "start": 407.39,
+   "end": 409.07
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Her cümlenin yanında «kim, ne zaman, ne» yazıyordu.",
+   "ar": "بجانب كل جملة كان مكتوباً: من، ومتى، وماذا.",
+   "start": 409.42,
+   "end": 415.46
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Yani her cümle kontrol ediliyor.",
+   "ar": "أي أن كل جملة تُفحص.",
+   "start": 415.81,
+   "end": 418.53
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Evet. Üç sorudan biri cevapsızsa cümle eksik demek.",
+   "ar": "نعم. إذا لم تُجب إحدى الأسئلة الثلاث فالجملة ناقصة.",
+   "start": 418.88,
+   "end": 424.0
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bugün hangi tutanağı yazacaksın?",
+   "ar": "أي محضر ستكتب اليوم؟",
+   "start": 424.35,
+   "end": 426.67
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Bugün toplantı yok. Ama geçen haftanın tutanağı temize çekilecek.",
+   "ar": "لا اجتماع اليوم. لكن محضر الأسبوع الماضي سيُنسخ بخط واضح.",
+   "start": 427.02,
+   "end": 431.42
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Temize çekmek ne demek?",
+   "ar": "ماذا يعني النسخ بخط واضح؟",
+   "start": 431.77,
+   "end": 433.93
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Karalamayı düzgün yazıya çevirmek demek.",
+   "ar": "يعني تحويل المسودة إلى نص مرتب.",
+   "start": 434.28,
+   "end": 437.64
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bilgisayarda mı yazılıyor?",
+   "ar": "هل يُكتب على الحاسوب؟",
+   "start": 437.99,
+   "end": 440.07
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Bilgisayarda yazılıyor, sonra çıktısı alınıyor.",
+   "ar": "يُكتب على الحاسوب، ثم تُؤخذ نسخة مطبوعة.",
+   "start": 440.42,
+   "end": 444.18
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "İmza atılıyor mu?",
+   "ar": "هل يُوقَّع؟",
+   "start": 444.53,
+   "end": 446.41
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Alt kısmı imzalanıyor. Yazana ve okuyana imza.",
+   "ar": "يُوقَّع الجزء الأسفل. توقيع الكاتب والقارئ.",
+   "start": 446.76,
+   "end": 451.36
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "İki imza mı?",
+   "ar": "توقيعان؟",
+   "start": 451.71,
+   "end": 453.51
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "İki imza. Böylece yazının okunduğu belli oluyor.",
+   "ar": "توقيعان. وهكذا يتبيّن أن النص قُرئ.",
+   "start": 453.86,
+   "end": 458.14
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bunu bilmiyordum.",
+   "ar": "لم أكن أعرف هذا.",
+   "start": 458.49,
+   "end": 460.21
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "Ben de bilmiyordum. İlk hafta öğreniliyor.",
+   "ar": "أنا أيضاً لم أكن أعرف. يُتعلم في الأسبوع الأول.",
+   "start": 460.56,
+   "end": 463.64
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Yarın ne var?",
+   "ar": "ماذا يوجد غداً؟",
+   "start": 463.99,
+   "end": 465.43
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Yeni bir çalışan geliyor. Onu tanıtacaklar.",
+   "ar": "يصل موظف جديد. سيقدّمونه.",
+   "start": 465.78,
+   "end": 469.14
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Kim geliyor?",
+   "ar": "من يأتي؟",
+   "start": 469.49,
+   "end": 470.85
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Adını bilmiyorum. Ama bizim bölümde çalışacakmış.",
+   "ar": "لا أعرف اسمه. لكن يقال إنه سيعمل في قسمنا.",
+   "start": 471.2,
+   "end": 475.0
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "O zaman yarın yeni biriyle tanışacaksın.",
+   "ar": "إذن ستتعرف غداً على شخص جديد.",
+   "start": 475.35,
+   "end": 478.75
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Tanışacağım. Ve belki yine tutanak yazacağım.",
+   "ar": "سأتعرف. وربما سأكتب محضراً مرة أخرى.",
+   "start": 479.1,
+   "end": 483.26
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 484.26,
+   "end": 486.94
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Tutanak yazmak kısa yazmayı öğretti.",
+   "ar": "علّمتني كتابة المحضر الإيجاز.",
+   "start": 487.29,
+   "end": 490.81
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir daha: Tutanak yazmak kısa yazmayı öğretti.",
+   "ar": "مرة أخرى: علّمتني كتابة المحضر الإيجاز.",
+   "start": 491.16,
+   "end": 496.12
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Saatleri ve isimleri kontrol etmeyi öğrendim.",
+   "ar": "تعلمت التحقق من الساعات والأسماء.",
+   "start": 496.47,
+   "end": 500.31
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Bir daha: Saatleri ve isimleri kontrol etmeyi öğrendim.",
+   "ar": "مرة أخرى: تعلمت التحقق من الساعات والأسماء.",
+   "start": 500.66,
+   "end": 506.1
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Her cümlenin yanında «kim, ne zaman, ne» yazıyordu.",
+   "ar": "بجانب كل جملة كان مكتوباً: من، ومتى، وماذا.",
+   "start": 506.45,
+   "end": 512.09
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bir daha: Her cümlenin yanında «kim, ne zaman, ne» yazıyordu.",
+   "ar": "مرة أخرى: بجانب كل جملة كان مكتوباً: من، ومتى، وماذا.",
+   "start": 512.44,
+   "end": 519.88
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Temize çekmek, karalamayı düzgün yazıya çevirmektir.",
+   "ar": "النسخ بخط واضح هو تحويل المسودة إلى نص مرتب.",
+   "start": 520.23,
+   "end": 524.47
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir daha: Temize çekmek, karalamayı düzgün yazıya çevirmektir.",
+   "ar": "مرة أخرى: النسخ بخط واضح هو تحويل المسودة إلى نص مرتب.",
+   "start": 524.82,
+   "end": 530.34
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Alt kısmı iki kişi imzalar.",
+   "ar": "يوقّع أسفل المحضر شخصان.",
+   "start": 530.69,
+   "end": 533.73
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Bir daha: Alt kısmı iki kişi imzalar.",
+   "ar": "مرة أخرى: يوقّع أسفل المحضر شخصان.",
+   "start": 534.08,
+   "end": 538.0
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Yarın yeni bir çalışan tanıtılacak.",
+   "ar": "غداً سيُقدَّم موظف جديد.",
+   "start": 538.35,
+   "end": 541.51
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın yeni bir çalışan tanıtılacak.",
+   "ar": "مرة أخرى: غداً سيُقدَّم موظف جديد.",
+   "start": 541.86,
+   "end": 546.74
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 547.74,
+   "end": 549.38
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "tutanak: toplantının yazılı özeti.",
+   "ar": "المحضر: الملخص المكتوب للاجتماع.",
+   "start": 549.73,
+   "end": 552.97
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "madde: yazılı listenin tek satırı.",
+   "ar": "البند: السطر الواحد من قائمة مكتوبة.",
+   "start": 553.32,
+   "end": 556.52
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "itiraz etmek: karşı çıkmak.",
+   "ar": "الاعتراض: أن يعترض المرء.",
+   "start": 556.87,
+   "end": 559.71
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "iddia etmek: doğru olduğunu söylemek.",
+   "ar": "الادعاء: أن يقول إن شيئاً صحيح.",
+   "start": 560.06,
+   "end": 563.34
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "suçlamak: birini hatalı göstermek.",
+   "ar": "الاتهام: أن ينسب المرء الخطأ إلى غيره.",
+   "start": 563.69,
+   "end": 567.41
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "temize çekmek: karalamayı düzgün yazmak.",
+   "ar": "النسخ بخط واضح: كتابة المسودة بشكل مرتب.",
+   "start": 567.76,
+   "end": 571.8
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "çıktı: bilgisayardan basılan kâğıt.",
+   "ar": "المطبوعة: الورقة المطبوعة من الحاسوب.",
+   "start": 572.15,
+   "end": 575.63
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "imza: adın el yazısıyla yazılmış hâli.",
+   "ar": "التوقيع: كتابة الاسم بخط اليد.",
+   "start": 575.98,
+   "end": 580.22
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 581.22,
+   "end": 585.58
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tutanak toplantı bittikten hemen sonra yazılır.",
+   "ar": "كرّروا: يُكتب المحضر مباشرة بعد انتهاء الاجتماع.",
+   "start": 589.58,
+   "end": 595.1
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Konuşmalar bölümü en uzun bölümdür.",
+   "ar": "كرّروا: قسم الكلام هو أطول الأقسام.",
+   "start": 599.1,
+   "end": 603.74
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tutanakta isim değil, öneri yazılır.",
+   "ar": "كرّروا: في المحضر تُكتب الفكرة لا الاسم.",
+   "start": 607.74,
+   "end": 612.66
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Satış bölümü tutanağa itiraz etti.",
+   "ar": "كرّروا: اعترض قسم البيع على المحضر.",
+   "start": 616.66,
+   "end": 621.86
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tutanak suçlamak için değil, hatırlamak için yazılır.",
+   "ar": "كرّروا: المحضر يُكتب للتذكر لا للاتهام.",
+   "start": 625.86,
+   "end": 631.5
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Müdür tutanakta bir saat hatası bulmuş.",
+   "ar": "كرّروا: وجد المدير خطأً في وقتٍ ما في المحضر.",
+   "start": 635.5,
+   "end": 641.14
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yeniden yazıldı ve tekrar dağıtıldı.",
+   "ar": "كرّروا: أُعيدت كتابته ووُزّع مرة أخرى.",
+   "start": 645.14,
+   "end": 649.7
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Her cümlenin yanında «kim, ne zaman, ne» yazıyordu.",
+   "ar": "كرّروا: بجانب كل جملة كان مكتوباً: من، ومتى، وماذا.",
+   "start": 653.7,
+   "end": 660.78
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Alt kısmı iki kişi imzalar.",
+   "ar": "كرّروا: يوقّع أسفل المحضر شخصان.",
+   "start": 664.78,
+   "end": 669.62
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir daha saati iki kez kontrol edeceğim.",
+   "ar": "كرّروا: سأتحقق من الساعة مرتين في المرة القادمة.",
+   "start": 673.62,
+   "end": 678.94
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 679.94,
+   "end": 683.3
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Tutanak neden hemen yazılır?",
+   "ar": "لماذا يُكتب المحضر مباشرة؟",
+   "start": 683.65,
+   "end": 686.37
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Cevap: unutulmadan yazılması gerektiği için.",
+   "ar": "الجواب: لأنه يجب أن يُكتب قبل أن يُنسى.",
+   "start": 686.72,
+   "end": 690.48
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Tutanakta ne yazılmaz?",
+   "ar": "ماذا لا يُكتب في المحضر؟",
+   "start": 690.83,
+   "end": 693.55
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Cevap: isim yazılmaz, öneri yazılır.",
+   "ar": "الجواب: لا يُكتب الاسم، بل تُكتب الفكرة.",
+   "start": 693.9,
+   "end": 697.34
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Satış bölümü neye itiraz etti?",
+   "ar": "على ماذا اعترض قسم البيع؟",
+   "start": 697.69,
+   "end": 700.29
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Cevap: «satış bölümü cevap verdi» cümlesine itiraz etti.",
+   "ar": "الجواب: اعترض على جملة «أجاب قسم البيع».",
+   "start": 700.64,
+   "end": 705.96
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Müdür ne dedi?",
+   "ar": "ماذا قال المدير؟",
+   "start": 706.31,
+   "end": 707.75
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Cevap: tutanağın hatırlamak için yazıldığını söyledi.",
+   "ar": "الجواب: قال إن المحضر يُكتب للتذكر.",
+   "start": 708.1,
+   "end": 712.5
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Kerem hangi hatayı yaptı?",
+   "ar": "أي خطأ ارتكب كريم؟",
+   "start": 712.85,
+   "end": 715.37
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Cevap: toplantı saatini yanlış yazdı.",
+   "ar": "الجواب: كتب ساعة الاجتماع خطأً.",
+   "start": 715.72,
+   "end": 719.2
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 720.2,
+   "end": 722.64
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bir toplantı kararını edilgen biçimde söyleyin. «...ildi» deyin. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: قولوا قرار اجتماع بصيغة المبني للمجهول. الآن دوركم.",
+   "start": 728.64,
+   "end": 736.68
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir cümleyi suçlamadan yeniden yazın. «...oldu» deyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: أعيدوا كتابة جملة دون اتهام. الآن دوركم.",
+   "start": 742.68,
+   "end": 751.16
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: «kim, ne zaman, ne» sorularını bir cümlede cevaplayın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: أجيبوا في جملة واحدة عن: من، ومتى، وماذا. الآن دوركم.",
+   "start": 757.16,
+   "end": 765.56
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bir hatayı kabul edip düzeltmeyi anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: اعترفوا بخطأ واشرحوا كيف صححتموه. الآن دوركم.",
+   "start": 771.56,
+   "end": 778.2
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Bugün «Tutanak» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «المحضر».",
+   "start": 778.55,
+   "end": 781.83
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Bir tutanak yazıldı, itiraz edildi, bir saat hatası düzeltildi.",
+   "ar": "كُتب محضر، واعتُرض عليه، وصُحّح خطأ في وقت.",
+   "start": 782.18,
+   "end": 787.62
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Yazı yazmak, hatırlamanın en sabırlı yoludur.",
+   "ar": "الكتابة هي أصبر طريق للتذكر.",
+   "start": 787.97,
+   "end": 791.93
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Yarın iş yerine yeni bir çalışan geliyor.",
+   "ar": "غداً يصل موظف جديد إلى مكان العمل.",
+   "start": 792.28,
+   "end": 795.92
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde yeni çalışan geliyor ve Kerem ona iş yerini tanıtıyor.",
+   "ar": "في الحلقة القادمة يصل الموظف الجديد، ويعرّفه كريم على مكان العمل.",
+   "start": 796.27,
+   "end": 801.91
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, üçüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الأول.",
+   "start": 802.26,
+   "end": 807.14
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 807.49,
+   "end": 811.37
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 811.72,
+   "end": 818.0
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 818.35,
+   "end": 822.23
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 822.58,
+   "end": 827.54
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 827.89,
+   "end": 833.53
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 833.88,
+   "end": 837.8
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 838.15,
+   "end": 841.71
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 199,
+  "ver": "b777ae89",
+  "prefix": "tr-b1-ep03"
+ }
+}

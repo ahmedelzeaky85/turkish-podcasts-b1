@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep04",
+ "order": 4,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Yeni İş Arkadaşı",
+ "titleAr": "الزميل الجديد",
+ "durationSeconds": 825.34,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19280703,
+   "sha256": "646fd79716065e2904d8f952e30f955b6dabc21f0eae607d302a809f7aa5a457"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13256452,
+   "sha256": "8190fc095fe63f50d078086ea770e3adf09c7c2f3355a3da67dff94ef2c83480"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10609277,
+   "sha256": "a2efd946dbd29d67be49f31b11ccf5cc865d17667523010986bea8a5190d6bd1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "a6e2972f",
+  "prefix": "tr-b1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 18675,
+ "arVttSha256": "74b01b16e7d3c6e8c39be866a6a8d55944fcfdd2c2d1d3362dbffe6f3e1837bd",
+ "arabicLatinLines": []
+}

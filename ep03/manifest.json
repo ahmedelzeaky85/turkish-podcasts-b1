@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep03",
+ "order": 3,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Tutanak",
+ "titleAr": "المحضر",
+ "durationSeconds": 841.71,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19517731,
+   "sha256": "366ed8f5cf9960e3eff5a8f7b05344f2469442c586f60e8cebc28a104e923e47"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13445623,
+   "sha256": "017a5e1aa8e06569be899ed09dfd53c225fad82279448f047a7532d4fab4454a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10851472,
+   "sha256": "0bbc53cfb64f532243c4a228afc5968e754577a5a342b8d6c0f15d273d73b61b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 199,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 199,
+  "ver": "b777ae89",
+  "prefix": "tr-b1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 18508,
+ "arVttSha256": "25a7f60f150601aca31952e0c18f64b4201ba0f627fb112aa5b6c23fc4599fd5",
+ "arabicLatinLines": []
+}
