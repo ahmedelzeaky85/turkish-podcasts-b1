@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep09",
+ "order": 9,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "İlk Kez Yalnız",
+ "titleAr": "أول مرة وحدي",
+ "durationSeconds": 822.06,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19067824,
+   "sha256": "d01d1ee92e0a9057b6b09ccb0162417fdeb4221584cecee1e827f8544e969f49"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13132607,
+   "sha256": "1278864c448a4a15663adc3b7a863a16a8e9096d06f1a588d220a01e751db975"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10514646,
+   "sha256": "91515c055e1bac977d02b70658e3369104ee681c85e2b7fefa853b832bb0812a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "bc2c3091",
+  "prefix": "tr-b1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 18869,
+ "arVttSha256": "83ea4c777fd2b2639ef547b1f471dfb5d3100c2001e539051b857aacba9e577c",
+ "arabicLatinLines": []
+}
