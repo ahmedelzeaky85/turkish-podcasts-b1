@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep11",
+ "order": 11,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Denize",
+ "titleAr": "إلى البحر",
+ "durationSeconds": 848.01,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19766721,
+   "sha256": "a8b3e6420cb9d596c36a3ce5169036a1456e0a08c354f43677a7da75ef6cc8fc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13618787,
+   "sha256": "833826d47ab75d49dad822a1e283e517ae15dc329adc97fb9a68dcb0d7526e2f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10930817,
+   "sha256": "6c69c9b41fc3c0958140b9a79f27bd2526b08d8f3a6185f64900eeb1ab165d0f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "20446b33",
+  "prefix": "tr-b1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 19815,
+ "arVttSha256": "91d2f39877bb9f6eb8afa0d833cf81ddfd692482426ebef903d34b6867eb42b7",
+ "arabicLatinLines": []
+}
