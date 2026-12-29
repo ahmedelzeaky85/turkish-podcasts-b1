@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep14",
+ "order": 14,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Veli Toplantısı",
+ "titleAr": "اجتماع أولياء الأمور",
+ "durationSeconds": 853.05,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20070970,
+   "sha256": "886d3f40f814afe7e338d30f08caed83b066229449400b04cad0d5edd02ec7d4"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13764588,
+   "sha256": "ffa0d5840b458aacba8f83e14e38f13f4a0581e73c7b0c16c1db87046d8d7542"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10996449,
+   "sha256": "0cc1892c43bd47e8d240c3e97597d55a25245e69b551d38074f9ed257ea2b24c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "2b40eae5",
+  "prefix": "tr-b1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 19381,
+ "arVttSha256": "306efa3a2a066cf551a626a15905ba7bf1f82591ecf9b3837aafe398e6ead760",
+ "arabicLatinLines": []
+}
