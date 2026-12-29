@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep17",
+ "order": 17,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Telefon",
+ "titleAr": "المكالمة",
+ "durationSeconds": 845.87,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19653800,
+   "sha256": "4723e377c71b22000fd387f4e278ec9f918e3c8ae51c016f206f4a15e12afc63"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13494812,
+   "sha256": "3f31e6a05898dd5452da8e8f643a438c27e63a29e9683cfac8a87b7fb994de70"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10827467,
+   "sha256": "07acde1dccf3b5bf5fe557dc02f6c1a867a12c864fc8c5d9de64378abd957605"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 211,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 211,
+  "ver": "be1bb948",
+  "prefix": "tr-b1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 19448,
+ "arVttSha256": "71611105976245bd47a28d5c831f2b588633597333fe9681343b4582f157488e",
+ "arabicLatinLines": []
+}
