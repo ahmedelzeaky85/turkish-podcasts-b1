@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep12",
+ "order": 12,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Anahtar",
+ "titleAr": "المفتاح",
+ "durationSeconds": 797.47,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18465348,
+   "sha256": "3b41038a6764daa697a91e7786b8f1c96f1c953b3fe4d088b51229f79a50f11c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12704276,
+   "sha256": "1a65b82042d3b94b7983cc4bcba959030db6a2909b8a530f0390b22051a2284e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10182825,
+   "sha256": "4c9f3934a307dea2fb0fd1203a025a1486e9526cc6e24e7935f7dfe010f6a138"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 203,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "fe961559",
+  "prefix": "tr-b1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 18583,
+ "arVttSha256": "ea8dca79edfad7433625d63939a24bf7fe17b8de5948f05e85ead7d1b0d3418e",
+ "arabicLatinLines": []
+}

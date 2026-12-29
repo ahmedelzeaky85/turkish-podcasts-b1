@@ -1,0 +1,1658 @@
+{
+ "id": "tr-b1-ep12",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 12,
+ "titleEn": "Anahtar",
+ "titleAr": "المفتاح",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 797.47,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, üçüncü seviye, on ikinci bölüm.",
+   "ar": "هذا هو المستوى المتوسط الأول، الحلقة الثانية عشرة.",
+   "start": 7.87,
+   "end": 10.95
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Anahtar» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «المفتاح».",
+   "start": 11.3,
+   "end": 14.78
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Evde tek anahtar kayboluyor ve bütün gün aranıyor.",
+   "ar": "يضيع المفتاح الوحيد في البيت ويُبحث عنه طوال اليوم.",
+   "start": 15.13,
+   "end": 19.73
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Arama, tartışma ve çözüm: hepsi bu bölümde.",
+   "ar": "البحث، والخلاف، والحل: كل ذلك في هذه الحلقة.",
+   "start": 20.08,
+   "end": 24.56
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 24.91,
+   "end": 27.03
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 27.38,
+   "end": 33.5
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 33.85,
+   "end": 40.81
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 41.16,
+   "end": 47.4
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 48.4,
+   "end": 50.84
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: kayboluş.",
+   "ar": "الجزء الأولى: الضياع.",
+   "start": 51.84,
+   "end": 54.6
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Anahtar ne zaman kayboldu?",
+   "ar": "متى ضاع المفتاح؟",
+   "start": 54.95,
+   "end": 57.23
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Sabah çıkarken vardı. Akşam dönünce yoktu.",
+   "ar": "كان موجوداً عند الخروج صباحاً. ولم يكن موجوداً عند العودة مساءً.",
+   "start": 57.58,
+   "end": 61.22
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Kapıyı nasıl açtın?",
+   "ar": "كيف فتحت الباب؟",
+   "start": 61.57,
+   "end": 63.41
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Yedek anahtarla. Komşuda duruyor.",
+   "ar": "بالمفتاح الاحتياطي. إنه عند الجار.",
+   "start": 63.76,
+   "end": 66.48
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Kaç yedek var?",
+   "ar": "كم مفتاحاً احتياطياً هناك؟",
+   "start": 66.83,
+   "end": 68.55
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Bir tane. Bu yüzden kayıp anahtar önemli.",
+   "ar": "واحد. ولهذا المفتاح الضائع مهم.",
+   "start": 68.9,
+   "end": 73.3
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "En son nerede kullandın?",
+   "ar": "أين استخدمته آخر مرة؟",
+   "start": 73.65,
+   "end": 75.77
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Sabah kapıyı kilitlerken. Sonra cebime koydum.",
+   "ar": "صباحاً حين أقفلت الباب. ثم وضعته في جيبي.",
+   "start": 76.12,
+   "end": 80.0
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Hangi cebe?",
+   "ar": "أي جيب؟",
+   "start": 80.35,
+   "end": 81.83
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Ceketin sağ cebine. Ama şimdi yok.",
+   "ar": "الجيب الأيمن للمعطف. لكنه غير موجود الآن.",
+   "start": 82.18,
+   "end": 85.22
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Cebi ters çevirdin mi?",
+   "ar": "هل قلبت الجيب؟",
+   "start": 85.57,
+   "end": 87.61
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Çevirdim. Sadece bir bilet çıktı.",
+   "ar": "قلبته. لم يخرج سوى تذكرة.",
+   "start": 87.96,
+   "end": 90.96
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Belki evde bir yere koydun.",
+   "ar": "ربما وضعته في مكان في البيت.",
+   "start": 91.31,
+   "end": 93.39
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Olabilir. Ama nereye?",
+   "ar": "ممكن. لكن أين؟",
+   "start": 93.74,
+   "end": 96.02
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Hangi odalara girdin?",
+   "ar": "أي غرف دخلت؟",
+   "start": 96.37,
+   "end": 98.13
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Mutfağa, salona ve banyoya.",
+   "ar": "المطبخ، والصالة، والحمام.",
+   "start": 98.48,
+   "end": 102.0
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Mutfakta ne yaptın?",
+   "ar": "ماذا فعلت في المطبخ؟",
+   "start": 102.35,
+   "end": 104.19
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Kahve yaptım. Sonra masaya oturdum.",
+   "ar": "صنعت قهوة. ثم جلست إلى الطاولة.",
+   "start": 104.54,
+   "end": 107.38
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Masanın üstüne baktın mı?",
+   "ar": "هل نظرت على الطاولة؟",
+   "start": 107.73,
+   "end": 109.69
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Baktım. Gazete ve bardak var, anahtar yok.",
+   "ar": "نظرت. هناك صحيفة وكأس، ولا مفتاح.",
+   "start": 110.04,
+   "end": 114.08
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Salonda?",
+   "ar": "وفي الصالة؟",
+   "start": 114.43,
+   "end": 115.79
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Koltukların arasına baktım. Yok.",
+   "ar": "نظرت بين الأرائك. لا شيء.",
+   "start": 116.14,
+   "end": 118.86
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Banyoda?",
+   "ar": "وفي الحمام؟",
+   "start": 119.21,
+   "end": 120.41
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Aynanın önüne baktım. Yok.",
+   "ar": "نظرت أمام المرآة. لا شيء.",
+   "start": 120.76,
+   "end": 123.16
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Çöpü attın mı?",
+   "ar": "هل أخرجت القمامة؟",
+   "start": 123.51,
+   "end": 125.23
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Attım. Sabah çıkarken çöpü de götürdüm.",
+   "ar": "أخرجتها. حين خرجت صباحاً أخذت القمامة أيضاً.",
+   "start": 125.58,
+   "end": 128.62
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Anahtar çöpe gitmiş olabilir mi?",
+   "ar": "هل يمكن أن يكون المفتاح ذهب مع القمامة؟",
+   "start": 128.97,
+   "end": 131.61
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Sanmıyorum. Cebimdeydi.",
+   "ar": "لا أظن. كان في جيبي.",
+   "start": 131.96,
+   "end": 134.2
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Ceketin cebi delik mi?",
+   "ar": "هل جيب المعطف مثقوب؟",
+   "start": 134.55,
+   "end": 136.75
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "Kontrol ettim, delik değil.",
+   "ar": "فحصت، ليس مثقوباً.",
+   "start": 137.1,
+   "end": 139.34
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "O zaman evde bir yerde.",
+   "ar": "إذن هو في مكان في البيت.",
+   "start": 139.69,
+   "end": 142.05
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Evde bir yerde ama bulunmuyor.",
+   "ar": "في مكان في البيت لكنه لا يُوجد.",
+   "start": 142.4,
+   "end": 145.32
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Sakin ol, birlikte ararız.",
+   "ar": "اهدأ، سنبحث معاً.",
+   "start": 145.67,
+   "end": 147.91
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "en": "Sakinim. Ama yedek anahtar da komşuda.",
+   "ar": "أنا هادئ. لكن المفتاح الاحتياطي أيضاً عند الجار.",
+   "start": 148.26,
+   "end": 151.58
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Komşu evde mi?",
+   "ar": "هل الجار في البيت؟",
+   "start": 151.93,
+   "end": 153.73
+  },
+  {
+   "n": 47,
+   "speaker": "Kerem",
+   "en": "Evde. Yarın sabah alırız.",
+   "ar": "في البيت. سنأخذه صباح غد.",
+   "start": 154.08,
+   "end": 156.28
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 157.28,
+   "end": 160.2
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Anahtar sabah vardı, akşam yoktu.",
+   "ar": "كان المفتاح موجوداً صباحاً، ولم يكن موجوداً مساءً.",
+   "start": 160.55,
+   "end": 163.95
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Anahtar sabah vardı, akşam yoktu.",
+   "ar": "مرة أخرى: كان المفتاح موجوداً صباحاً، ولم يكن موجوداً مساءً.",
+   "start": 164.3,
+   "end": 168.78
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Kapıyı yedek anahtarla açtım.",
+   "ar": "فتحت الباب بالمفتاح الاحتياطي.",
+   "start": 169.13,
+   "end": 171.89
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Kapıyı yedek anahtarla açtım.",
+   "ar": "مرة أخرى: فتحت الباب بالمفتاح الاحتياطي.",
+   "start": 172.24,
+   "end": 176.6
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "En son sabah kapıyı kilitlerken kullandım.",
+   "ar": "استخدمته آخر مرة صباحاً حين أقفلت الباب.",
+   "start": 176.95,
+   "end": 180.55
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: En son sabah kapıyı kilitlerken kullandım.",
+   "ar": "مرة أخرى: استخدمته آخر مرة صباحاً حين أقفلت الباب.",
+   "start": 180.9,
+   "end": 185.78
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Cebimde bir bilet vardı, anahtar yoktu.",
+   "ar": "في جيبي كانت هناك تذكرة، ولم يكن المفتاح.",
+   "start": 186.13,
+   "end": 189.57
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Cebimde bir bilet vardı, anahtar yoktu.",
+   "ar": "مرة أخرى: في جيبي كانت هناك تذكرة، ولم يكن المفتاح.",
+   "start": 189.92,
+   "end": 196.28
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Çöpü sabah çıkarken götürdüm.",
+   "ar": "أخرجت القمامة حين خرجت صباحاً.",
+   "start": 196.63,
+   "end": 199.11
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: Çöpü sabah çıkarken götürdüm.",
+   "ar": "مرة أخرى: أخرجت القمامة حين خرجت صباحاً.",
+   "start": 199.46,
+   "end": 203.9
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Ceketin cebi delik değil.",
+   "ar": "جيب المعطف ليس مثقوباً.",
+   "start": 204.25,
+   "end": 206.69
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Bir daha: Ceketin cebi delik değil.",
+   "ar": "مرة أخرى: جيب المعطف ليس مثقوباً.",
+   "start": 207.04,
+   "end": 211.4
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: arama.",
+   "ar": "الجزء الثانية: البحث.",
+   "start": 212.4,
+   "end": 214.72
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Aramaya nereden başladık?",
+   "ar": "من أين بدأنا البحث؟",
+   "start": 215.07,
+   "end": 217.23
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Girişten. Ayakkabıların olduğu yerden.",
+   "ar": "من المدخل. من مكان الأحذية.",
+   "start": 217.58,
+   "end": 220.86
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Ayakkabıları kaldırdın mı?",
+   "ar": "هل رفعت الأحذية؟",
+   "start": 221.21,
+   "end": 223.45
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Kaldırdım. Toz ve bir bozuk para çıktı.",
+   "ar": "رفعتها. ظهر غبار وعملة معدنية.",
+   "start": 223.8,
+   "end": 227.72
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Bozuk para cebine düşmüş olabilir.",
+   "ar": "قد تكون العملة سقطت من جيبك.",
+   "start": 228.07,
+   "end": 230.51
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Olabilir. Ama anahtar daha ağır.",
+   "ar": "ممكن. لكن المفتاح أثقل.",
+   "start": 230.86,
+   "end": 233.66
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Ağır şey daha kolay bulunur.",
+   "ar": "الشيء الثقيل يُوجد أسهل.",
+   "start": 234.01,
+   "end": 236.89
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Bulunmuyor işte.",
+   "ar": "لكنه لا يُوجد.",
+   "start": 237.24,
+   "end": 238.76
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Çekyatın altına baktın mı?",
+   "ar": "هل نظرت تحت الأريكة؟",
+   "start": 239.11,
+   "end": 241.15
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Baktım. Bir kalem ve iki düğme var.",
+   "ar": "نظرت. هناك قلم وزرّان.",
+   "start": 241.5,
+   "end": 245.02
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Düğmeler nereden çıktı?",
+   "ar": "من أين جاءت الأزرار؟",
+   "start": 245.37,
+   "end": 247.29
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Bilmiyorum. Belki gömlekten.",
+   "ar": "لا أعرف. ربما من قميص.",
+   "start": 247.64,
+   "end": 250.2
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Mutfakta çekmeceleri açtın mı?",
+   "ar": "هل فتحت أدراج المطبخ؟",
+   "start": 250.55,
+   "end": 253.23
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Hepsini açtım. Kaşıklar, çatallar, peçeteler.",
+   "ar": "فتحتها كلها. ملاعق وشوك ومناديل.",
+   "start": 253.58,
+   "end": 258.38
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Buzdolabına baktın mı?",
+   "ar": "هل نظرت في الثلاجة؟",
+   "start": 258.73,
+   "end": 260.73
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Buzdolabına mı?",
+   "ar": "في الثلاجة؟",
+   "start": 261.08,
+   "end": 262.4
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "İnsan bazen elindekini buzdolabına koyuyor.",
+   "ar": "أحياناً يضع الإنسان ما في يده في الثلاجة.",
+   "start": 262.75,
+   "end": 266.63
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Doğru. Geçen yıl telefonumu oraya koymuştum.",
+   "ar": "صحيح. في العام الماضي وضعت هاتفي هناك.",
+   "start": 266.98,
+   "end": 270.7
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Buldun mu?",
+   "ar": "هل وجدته؟",
+   "start": 271.05,
+   "end": 272.41
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Yok. Sadece süt ve peynir var.",
+   "ar": "لا. هناك حليب وجبن فقط.",
+   "start": 272.76,
+   "end": 275.96
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Balkona çıktın mı?",
+   "ar": "هل خرجت إلى الشرفة؟",
+   "start": 276.31,
+   "end": 277.95
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Sabah çıktım. Sigara içmedim ama hava almak için çıktım.",
+   "ar": "خرجت صباحاً. لم أُدخن لكنني خرجت للهواء.",
+   "start": 278.3,
+   "end": 282.38
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Orada bir şey düşürmüş olabilirsin.",
+   "ar": "قد يكون سقط منك شيء هناك.",
+   "start": 282.73,
+   "end": 285.05
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Baktım. Saksının yanında yok.",
+   "ar": "نظرت. ليس قرب الأصيص.",
+   "start": 285.4,
+   "end": 288.2
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Saksının içine baktın mı?",
+   "ar": "هل نظرت داخل الأصيص؟",
+   "start": 288.55,
+   "end": 290.91
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Bakmadım.",
+   "ar": "لم أنظر.",
+   "start": 291.26,
+   "end": 292.42
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Neden bakmadın?",
+   "ar": "لماذا لم تنظر؟",
+   "start": 292.77,
+   "end": 294.25
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Aklıma gelmedi.",
+   "ar": "لم يخطر ببالي.",
+   "start": 294.6,
+   "end": 296.04
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Şimdi bak.",
+   "ar": "انظر الآن.",
+   "start": 296.39,
+   "end": 297.51
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Baktım. Toprak ve bir taş var.",
+   "ar": "نظرت. هناك تراب وحجر.",
+   "start": 297.86,
+   "end": 301.06
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Başka nereye bakmadık?",
+   "ar": "أين لم ننظر بعد؟",
+   "start": 301.41,
+   "end": 303.17
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "Çamaşır makinesinin arkasına bakmadık.",
+   "ar": "لم ننظر خلف الغسالة.",
+   "start": 303.52,
+   "end": 306.4
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 307.4,
+   "end": 310.24
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Aramaya girişten başladık.",
+   "ar": "بدأنا البحث من المدخل.",
+   "start": 310.59,
+   "end": 312.83
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Bir daha: Aramaya girişten başladık.",
+   "ar": "مرة أخرى: بدأنا البحث من المدخل.",
+   "start": 313.18,
+   "end": 316.82
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Ayakkabıların altından bir bozuk para çıktı.",
+   "ar": "من تحت الأحذية ظهرت عملة معدنية.",
+   "start": 317.17,
+   "end": 320.97
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bir daha: Ayakkabıların altından bir bozuk para çıktı.",
+   "ar": "مرة أخرى: من تحت الأحذية ظهرت عملة معدنية.",
+   "start": 321.32,
+   "end": 326.28
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Çekyatın altında bir kalem ve iki düğme var.",
+   "ar": "تحت الأريكة قلم وزرّان.",
+   "start": 326.63,
+   "end": 330.91
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Çekyatın altında bir kalem ve iki düğme var.",
+   "ar": "مرة أخرى: تحت الأريكة قلم وزرّان.",
+   "start": 331.26,
+   "end": 337.3
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "İnsan bazen elindekini buzdolabına koyuyor.",
+   "ar": "أحياناً يضع الإنسان ما في يده في الثلاجة.",
+   "start": 337.65,
+   "end": 341.53
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: İnsan bazen elindekini buzdolabına koyuyor.",
+   "ar": "مرة أخرى: أحياناً يضع الإنسان ما في يده في الثلاجة.",
+   "start": 341.88,
+   "end": 347.16
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Saksının içine bakmadım, aklıma gelmedi.",
+   "ar": "لم أنظر داخل الأصيص، لم يخطر ببالي.",
+   "start": 347.51,
+   "end": 351.31
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: Saksının içine bakmadım, aklıma gelmedi.",
+   "ar": "مرة أخرى: لم أنظر داخل الأصيص، لم يخطر ببالي.",
+   "start": 351.66,
+   "end": 356.38
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Makinenin arkasına baktık, anahtar yoktu.",
+   "ar": "نظرنا خلف الغسالة، ولم يكن هناك مفتاح.",
+   "start": 356.73,
+   "end": 360.57
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Makinenin arkasına baktık, anahtar yoktu.",
+   "ar": "مرة أخرى: نظرنا خلف الغسالة، ولم يكن هناك مفتاح.",
+   "start": 360.92,
+   "end": 366.12
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: çözüm.",
+   "ar": "الجزء الثالثة: الحل.",
+   "start": 367.12,
+   "end": 369.16
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Makinenin arkasına baktın mı?",
+   "ar": "هل نظرت خلف الغسالة؟",
+   "start": 369.51,
+   "end": 371.91
+  },
+  {
+   "n": 109,
+   "speaker": "Kerem",
+   "en": "Baktım. Toz ve bir çorap var.",
+   "ar": "نظرت. غبار وجورب.",
+   "start": 372.26,
+   "end": 375.94
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Anahtar yok mu?",
+   "ar": "لا مفتاح؟",
+   "start": 376.29,
+   "end": 377.65
+  },
+  {
+   "n": 111,
+   "speaker": "Kerem",
+   "en": "Yok.",
+   "ar": "لا.",
+   "start": 378.0,
+   "end": 379.04
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir dakika. Sabah çöpü attığını söyledin.",
+   "ar": "لحظة. قلت إنك أخرجت القمامة صباحاً.",
+   "start": 379.39,
+   "end": 382.91
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Evet, söyledim.",
+   "ar": "نعم، قلت.",
+   "start": 383.26,
+   "end": 384.98
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Çöpü nereye attın?",
+   "ar": "أين ألقيت القمامة؟",
+   "start": 385.33,
+   "end": 387.25
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Sokaktaki büyük konteynere.",
+   "ar": "في الحاوية الكبيرة في الشارع.",
+   "start": 387.6,
+   "end": 390.16
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Konteyner boşaltıldı mı?",
+   "ar": "هل فُرّغت الحاوية؟",
+   "start": 390.51,
+   "end": 392.59
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Sanırım boşaltıldı. Kamyon sabah geliyor.",
+   "ar": "أظن أنها فُرّغت. الشاحنة تأتي صباحاً.",
+   "start": 392.94,
+   "end": 396.42
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "O zaman çöpü arayamayız.",
+   "ar": "إذن لا يمكننا البحث في القمامة.",
+   "start": 396.77,
+   "end": 399.05
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Arayamayız. Ama eminim ki anahtar çöpte değil.",
+   "ar": "لا يمكننا. لكنني متأكد أن المفتاح ليس في القمامة.",
+   "start": 399.4,
+   "end": 403.48
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Neden eminsin?",
+   "ar": "لماذا أنت متأكد؟",
+   "start": 403.83,
+   "end": 405.35
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Çöpü götürürken ceketim askıdaydı.",
+   "ar": "حين أخرجت القمامة كان معطفي على المشجب.",
+   "start": 405.7,
+   "end": 408.9
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Yani anahtar evde.",
+   "ar": "أي أن المفتاح في البيت.",
+   "start": 409.25,
+   "end": 411.53
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Evde. Ama nerede?",
+   "ar": "في البيت. لكن أين؟",
+   "start": 411.88,
+   "end": 414.12
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Bir yere koymuş olmalısın.",
+   "ar": "لا بد أنك وضعته في مكان.",
+   "start": 414.47,
+   "end": 416.67
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Koyduğumu hatırlamıyorum.",
+   "ar": "لا أتذكر أنني وضعته.",
+   "start": 417.02,
+   "end": 419.06
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "O zaman alışkanlıklarını düşün.",
+   "ar": "إذن فكر في عاداتك.",
+   "start": 419.41,
+   "end": 421.89
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Her gün aynı yere koyuyorum: kapının yanındaki küçük tabağa.",
+   "ar": "أضعه كل يوم في المكان نفسه: الطبق الصغير قرب الباب.",
+   "start": 422.24,
+   "end": 427.08
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Tabakta var mı?",
+   "ar": "هل هو في الطبق؟",
+   "start": 427.43,
+   "end": 428.95
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Tabakta yok. Ama tabağın altına bakmadım.",
+   "ar": "ليس في الطبق. لكنني لم أنظر تحت الطبق.",
+   "start": 429.3,
+   "end": 432.58
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Bak.",
+   "ar": "انظر.",
+   "start": 432.93,
+   "end": 434.09
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "Buldum!",
+   "ar": "وجدته!",
+   "start": 434.44,
+   "end": 435.44
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Neredeymiş?",
+   "ar": "أين كان؟",
+   "start": 435.79,
+   "end": 437.15
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Tabağın altında. Sabah aceleyle koymuşum.",
+   "ar": "تحت الطبق. وضعته بعجلة صباحاً.",
+   "start": 437.5,
+   "end": 440.7
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Yani hiç kaybolmamış.",
+   "ar": "أي أنه لم يضع إطلاقاً.",
+   "start": 441.05,
+   "end": 443.77
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Kaybolmamış. Ben yanlış yere bakmışım.",
+   "ar": "لم يضع. أنا نظرت في المكان الخطأ.",
+   "start": 444.12,
+   "end": 447.04
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Bütün gün bunun için mi arandık?",
+   "ar": "هل بحثنا طوال اليوم من أجل هذا؟",
+   "start": 447.39,
+   "end": 449.99
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Bütün gün. Ama bir şey öğrendim.",
+   "ar": "طوال اليوم. لكنني تعلمت شيئاً.",
+   "start": 450.34,
+   "end": 453.34
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Ne öğrendin?",
+   "ar": "ماذا تعلمت؟",
+   "start": 453.69,
+   "end": 455.17
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "en": "Aramaya başlamadan önce alışkanlığı düşünmek gerekiyor.",
+   "ar": "قبل بدء البحث يجب التفكير في العادة.",
+   "start": 455.52,
+   "end": 459.84
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Bir de yedek anahtar meselesi var.",
+   "ar": "وهناك أيضاً مسألة المفتاح الاحتياطي.",
+   "start": 460.19,
+   "end": 463.23
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "en": "Var. Yarın iki yedek yaptıracağım.",
+   "ar": "نعم. غداً سأصنع مفتاحين احتياطيين.",
+   "start": 463.58,
+   "end": 466.5
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 467.5,
+   "end": 469.98
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Çöpü götürürken ceketim askıdaydı.",
+   "ar": "حين أخرجت القمامة كان معطفي على المشجب.",
+   "start": 470.33,
+   "end": 473.37
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bir daha: Çöpü götürürken ceketim askıdaydı.",
+   "ar": "مرة أخرى: حين أخرجت القمامة كان معطفي على المشجب.",
+   "start": 473.72,
+   "end": 478.24
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Her gün anahtarı kapının yanındaki tabağa koyuyorum.",
+   "ar": "أضع المفتاح كل يوم في الطبق قرب الباب.",
+   "start": 478.59,
+   "end": 482.91
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir daha: Her gün anahtarı kapının yanındaki tabağa koyuyorum.",
+   "ar": "مرة أخرى: أضع المفتاح كل يوم في الطبق قرب الباب.",
+   "start": 483.26,
+   "end": 489.3
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Tabağın altına bakmadım.",
+   "ar": "لم أنظر تحت الطبق.",
+   "start": 489.65,
+   "end": 491.81
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Bir daha: Tabağın altına bakmadım.",
+   "ar": "مرة أخرى: لم أنظر تحت الطبق.",
+   "start": 492.16,
+   "end": 495.48
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Anahtar tabağın altındaymış.",
+   "ar": "كان المفتاح تحت الطبق.",
+   "start": 495.83,
+   "end": 498.43
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Bir daha: Anahtar tabağın altındaymış.",
+   "ar": "مرة أخرى: كان المفتاح تحت الطبق.",
+   "start": 498.78,
+   "end": 503.06
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Hiç kaybolmamış, ben yanlış yere bakmışım.",
+   "ar": "لم يضع إطلاقاً، أنا نظرت في المكان الخطأ.",
+   "start": 503.41,
+   "end": 506.85
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Bir daha: Hiç kaybolmamış, ben yanlış yere bakmışım.",
+   "ar": "مرة أخرى: لم يضع إطلاقاً، أنا نظرت في المكان الخطأ.",
+   "start": 507.2,
+   "end": 511.84
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Yarın iki yedek anahtar yaptıracağım.",
+   "ar": "غداً سأصنع مفتاحين احتياطيين.",
+   "start": 512.19,
+   "end": 515.15
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bir daha: Yarın iki yedek anahtar yaptıracağım.",
+   "ar": "مرة أخرى: غداً سأصنع مفتاحين احتياطيين.",
+   "start": 515.5,
+   "end": 519.78
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 520.78,
+   "end": 522.54
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "anahtar: kapıyı açan küçük demir.",
+   "ar": "المفتاح: القطعة الحديدية الصغيرة التي تفتح الباب.",
+   "start": 522.89,
+   "end": 526.45
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "yedek: ikinci olarak saklanan.",
+   "ar": "الاحتياطي: ما يُحفظ كبديل.",
+   "start": 526.8,
+   "end": 529.72
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "ceket: üst giysisi.",
+   "ar": "المعطف: لباس علوي.",
+   "start": 530.07,
+   "end": 532.79
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "cep: giysideki küçük bölme.",
+   "ar": "الجيب: الجيب الصغير في الثوب.",
+   "start": 533.14,
+   "end": 535.98
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "konteyner: büyük çöp kutusu.",
+   "ar": "الحاوية: صندوق القمامة الكبير.",
+   "start": 536.33,
+   "end": 539.45
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "alışkanlık: sürekli yapılan şey.",
+   "ar": "العادة: ما يُفعل باستمرار.",
+   "start": 539.8,
+   "end": 542.92
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "çekmece: dolabın çekilen gözü.",
+   "ar": "الدرج: جزء الخزانة المسحوب.",
+   "start": 543.27,
+   "end": 546.47
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "bozuk para: madenî para.",
+   "ar": "العملة المعدنية: النقد المعدني.",
+   "start": 546.82,
+   "end": 549.58
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 550.58,
+   "end": 555.06
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Anahtar sabah vardı, akşam yoktu.",
+   "ar": "كرّروا: كان المفتاح موجوداً صباحاً، ولم يكن موجوداً مساءً.",
+   "start": 559.06,
+   "end": 564.22
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kapıyı yedek anahtarla açtım.",
+   "ar": "كرّروا: فتحت الباب بالمفتاح الاحتياطي.",
+   "start": 568.22,
+   "end": 572.26
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Tekrar edin: En son sabah kapıyı kilitlerken kullandım.",
+   "ar": "كرّروا: استخدمته آخر مرة صباحاً حين أقفلت الباب.",
+   "start": 576.26,
+   "end": 581.34
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İnsan bazen elindekini buzdolabına koyuyor.",
+   "ar": "كرّروا: أحياناً يضع الإنسان ما في يده في الثلاجة.",
+   "start": 585.34,
+   "end": 590.54
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Saksının içine bakmadım, aklıma gelmedi.",
+   "ar": "كرّروا: لم أنظر داخل الأصيص، لم يخطر ببالي.",
+   "start": 594.54,
+   "end": 599.42
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Çöpü götürürken ceketim askıdaydı.",
+   "ar": "كرّروا: حين أخرجت القمامة كان معطفي على المشجب.",
+   "start": 603.42,
+   "end": 608.5
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Her gün anahtarı tabağa koyuyorum.",
+   "ar": "كرّروا: أضع المفتاح كل يوم في الطبق.",
+   "start": 612.5,
+   "end": 617.42
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Anahtar tabağın altındaymış.",
+   "ar": "كرّروا: كان المفتاح تحت الطبق.",
+   "start": 621.42,
+   "end": 625.5
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Hiç kaybolmamış, ben yanlış yere bakmışım.",
+   "ar": "كرّروا: لم يضع إطلاقاً، أنا نظرت في المكان الخطأ.",
+   "start": 629.5,
+   "end": 634.1
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yarın iki yedek anahtar yaptıracağım.",
+   "ar": "كرّروا: غداً سأصنع مفتاحين احتياطيين.",
+   "start": 638.1,
+   "end": 642.62
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 643.62,
+   "end": 647.54
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Anahtar ne zaman kayboldu?",
+   "ar": "متى ضاع المفتاح؟",
+   "start": 647.89,
+   "end": 650.21
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Cevap: sabah vardı, akşam yoktu.",
+   "ar": "الجواب: كان موجوداً صباحاً، ولم يكن موجوداً مساءً.",
+   "start": 650.56,
+   "end": 654.56
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Kerem kapıyı nasıl açtı?",
+   "ar": "كيف فتح كريم الباب؟",
+   "start": 654.91,
+   "end": 657.27
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Cevap: komşudaki yedek anahtarla açtı.",
+   "ar": "الجواب: فتحه بالمفتاح الاحتياطي عند الجار.",
+   "start": 657.62,
+   "end": 661.38
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Çöp neden aranamadı?",
+   "ar": "لماذا لم يمكن البحث في القمامة؟",
+   "start": 661.73,
+   "end": 663.85
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Cevap: konteyner boşaltıldığı için aranamadı.",
+   "ar": "الجواب: لم يمكن البحث لأن الحاوية فُرّغت.",
+   "start": 664.2,
+   "end": 668.4
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Anahtar neredeymiş?",
+   "ar": "أين كان المفتاح؟",
+   "start": 668.75,
+   "end": 670.63
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Cevap: kapının yanındaki tabağın altındaymış.",
+   "ar": "الجواب: كان تحت الطبق قرب الباب.",
+   "start": 670.98,
+   "end": 674.74
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Kerem ne öğrendi?",
+   "ar": "ماذا تعلم كريم؟",
+   "start": 675.09,
+   "end": 677.29
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Cevap: aramadan önce alışkanlığı düşünmek gerektiğini öğrendi.",
+   "ar": "الجواب: تعلم أن يفكر في العادة قبل البحث.",
+   "start": 677.64,
+   "end": 682.48
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 683.48,
+   "end": 685.76
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: kaybettiğiniz bir şeyi nerede aradığınızı anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا أين بحثتم عن شيء أضعتموه. الآن دوركم.",
+   "start": 691.76,
+   "end": 699.0
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir alışkanlığınızı söyleyin. «her gün ...» kalıbını kullanın. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: اذكروا عادة لكم بصيغة «كل يوم ...». الآن دوركم.",
+   "start": 705.0,
+   "end": 713.0
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir şeyi bulduğunuzda ne dediğinizi aktarın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: انقلوا ما تقولونه حين تجدون شيئاً. الآن دوركم.",
+   "start": 719.0,
+   "end": 725.76
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: «...mışım» ile küçük bir şaşkınlık anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: عبّروا عن مفاجأة صغيرة بصيغة النقل. الآن دوركم.",
+   "start": 731.76,
+   "end": 738.36
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Bugün «Anahtar» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «المفتاح».",
+   "start": 738.71,
+   "end": 741.79
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Anahtar kaybolmadı, yanlış yere konuldu.",
+   "ar": "لم يضع المفتاح، بل وُضع في المكان الخطأ.",
+   "start": 742.14,
+   "end": 745.7
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Aramadan önce alışkanlığı düşünmek zaman kazandırır.",
+   "ar": "التفكير في العادة قبل البحث يوفّر الوقت.",
+   "start": 746.05,
+   "end": 750.29
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Yarın yeni bir okul yılı başlıyor.",
+   "ar": "غداً تبدأ سنة دراسية جديدة.",
+   "start": 750.64,
+   "end": 753.84
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Elif yeni bir sınıfla ilk gününe başlıyor.",
+   "ar": "في الحلقة القادمة تبدأ إليف يومها الأول مع صف جديد.",
+   "start": 754.19,
+   "end": 758.67
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, üçüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الأول.",
+   "start": 759.02,
+   "end": 763.38
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 763.73,
+   "end": 767.61
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 767.96,
+   "end": 774.32
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 774.67,
+   "end": 778.79
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 779.14,
+   "end": 783.54
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 783.89,
+   "end": 789.17
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 789.52,
+   "end": 793.32
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 793.67,
+   "end": 797.47
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "fe961559",
+  "prefix": "tr-b1-ep12"
+ }
+}
