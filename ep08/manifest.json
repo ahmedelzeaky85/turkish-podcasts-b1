@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep08",
+ "order": 8,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Direksiyon Sınavı",
+ "titleAr": "اختبار القيادة",
+ "durationSeconds": 831.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19446181,
+   "sha256": "08f046f0b2d23260d74d0699f949baef58fe1300ce55b758bbbf2ac82092310e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13399540,
+   "sha256": "6f3e35d828f40574253651c6eabf0a63e19869fdde783bbcbcfa186c6addf049"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10699595,
+   "sha256": "03e37f4fb86a87566679e983171c12197c7fdd12ad18b7928093c609b70cc952"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "028b90cc",
+  "prefix": "tr-b1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 19493,
+ "arVttSha256": "46f981019f85743ce15a23820298703bec6eeac36cefdc76880c3ec6751a3183",
+ "arabicLatinLines": []
+}
