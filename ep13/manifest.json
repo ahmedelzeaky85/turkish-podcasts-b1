@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep13",
+ "order": 13,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "İlk Okul Günü",
+ "titleAr": "أول يوم دراسي",
+ "durationSeconds": 844.68,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20026599,
+   "sha256": "77ba5f590e8e9466c8e97dc9c828d8c2dc54f2c86ed7913c7eb3c0919a2631f4"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13629028,
+   "sha256": "fd5b7480136556bfe99c0ed91a52ac31ce92e6af93861adeef366a8b1ef1eea8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10887550,
+   "sha256": "ddb03d2ca45e66d8adf3d51dcc83e1b650eeae33735cf9dd50892e844216037e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "7a3533ec",
+  "prefix": "tr-b1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 19624,
+ "arVttSha256": "671348f5eb9c44a4b0c738d542e883476aec64496856345ec511aae0757de9f0",
+ "arabicLatinLines": []
+}
