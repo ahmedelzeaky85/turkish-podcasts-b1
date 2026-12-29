@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep10",
+ "order": 10,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Yolda Kaldık",
+ "titleAr": "توقفنا في الطريق",
+ "durationSeconds": 806.69,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18750444,
+   "sha256": "eb6d131fda34feff828478c350aad636205ef908cbe365a3e96b843cd1fe115f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12900947,
+   "sha256": "194d69ca6606d1c8976c3fc4a0308cb65ff97c93d010b13dd93eae3bc95f8920"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10305043,
+   "sha256": "38c8d302f74464750de7b65306918540398e757f444197b38802d801d7c00882"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "7af48e3a",
+  "prefix": "tr-b1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 19156,
+ "arVttSha256": "c112f86a5c2dc56b6327fa32e9f82ca0931ec33d834fdafe870731f84d7574a8",
+ "arabicLatinLines": []
+}

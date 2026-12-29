@@ -1,0 +1,1674 @@
+{
+ "id": "tr-b1-ep10",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 10,
+ "titleEn": "Yolda Kaldık",
+ "titleAr": "توقفنا في الطريق",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 806.69,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.04
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, üçüncü seviye, onuncu bölüm.",
+   "ar": "هذا هو المستوى المتوسط الأول، الحلقة العاشرة.",
+   "start": 7.39,
+   "end": 10.47
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bugün «Yolda Kaldık» hikâyesini dinleyeceksiniz.",
+   "ar": "اليوم تستمعون إلى قصة «توقفنا في الطريق».",
+   "start": 10.82,
+   "end": 14.34
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Araba yolda bozuluyor. Kerem yardım istiyor, Elif telefonda yönlendiriyor.",
+   "ar": "تتعطل السيارة في الطريق. يطلب كريم المساعدة، وتوجّهه إليف في الهاتف.",
+   "start": 14.69,
+   "end": 20.73
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Ustaya ne söylenir, çekici nasıl çağrılır: bu bölümde.",
+   "ar": "ماذا يُقال للميكانيكي، وكيف تُستدعى سيارة السحب: في هذه الحلقة.",
+   "start": 21.08,
+   "end": 25.4
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 25.75,
+   "end": 27.99
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 28.34,
+   "end": 34.82
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 35.17,
+   "end": 42.01
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 42.36,
+   "end": 48.24
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 49.24,
+   "end": 51.68
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: bozulma.",
+   "ar": "الجزء الأولى: التعطل.",
+   "start": 52.68,
+   "end": 55.32
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Araba gerçekten bozuldu mu?",
+   "ar": "هل تعطلت السيارة فعلاً؟",
+   "start": 55.67,
+   "end": 58.23
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Bozuldu. Motor çalışıyor ama araba gitmiyor.",
+   "ar": "تعطلت. المحرك يعمل لكن السيارة لا تسير.",
+   "start": 58.58,
+   "end": 62.7
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Neredesin?",
+   "ar": "أين أنت؟",
+   "start": 63.05,
+   "end": 64.45
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Şehir çıkışında. Benzinlikten iki yüz metre sonra.",
+   "ar": "عند مخرج المدينة. بعد محطة البنزين بمئتي متر.",
+   "start": 64.8,
+   "end": 68.96
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Araba tamamen durdu mu?",
+   "ar": "هل توقفت السيارة تماماً؟",
+   "start": 69.31,
+   "end": 71.35
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Durdu. Dörtlüleri yaktım.",
+   "ar": "توقفت. أشعلت الأضواء الرباعية.",
+   "start": 71.7,
+   "end": 74.62
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "İyi yapmışsın. Üçgeni koydun mu?",
+   "ar": "أحسنت. هل وضعت المثلث؟",
+   "start": 74.97,
+   "end": 78.05
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Koydum. Yüz metre geriye.",
+   "ar": "وضعته. مئة متر إلى الخلف.",
+   "start": 78.4,
+   "end": 81.04
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Kendin güvenli bir yerde misin?",
+   "ar": "هل أنت في مكان آمن؟",
+   "start": 81.39,
+   "end": 83.75
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Evet. Bariyerin arkasındayım.",
+   "ar": "نعم. أنا خلف الحاجز.",
+   "start": 84.1,
+   "end": 86.58
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Arabanın altına baktın mı?",
+   "ar": "هل نظرت تحت السيارة؟",
+   "start": 86.93,
+   "end": 89.09
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Baktım. Yağ damlıyor.",
+   "ar": "نظرت. الزيت يقطر.",
+   "start": 89.44,
+   "end": 91.88
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Bu iyi bir işaret değil.",
+   "ar": "هذه ليست علامة جيدة.",
+   "start": 92.23,
+   "end": 94.27
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Değil. Motoru zorlamadım, hemen stop ettim.",
+   "ar": "ليست جيدة. لم أُجهد المحرك، أوقفته فوراً.",
+   "start": 94.62,
+   "end": 97.98
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Doğru yapmışsın.",
+   "ar": "أحسنت.",
+   "start": 98.33,
+   "end": 99.85
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Ne yapmalıyım?",
+   "ar": "ماذا يجب أن أفعل؟",
+   "start": 100.2,
+   "end": 101.72
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Önce sigorta şirketini ara. Sonra çekici iste.",
+   "ar": "أولاً اتصل بشركة التأمين. ثم اطلب سيارة سحب.",
+   "start": 102.07,
+   "end": 106.31
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Sigorta numarası nerede?",
+   "ar": "أين رقم التأمين؟",
+   "start": 106.66,
+   "end": 108.66
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Torpidoda bir dosya var. Yeşil klasör.",
+   "ar": "في صندوق السيارة ملف. المجلد الأخضر.",
+   "start": 109.01,
+   "end": 112.05
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Buldum. Poliçe numarası içinde.",
+   "ar": "وجدت. رقم البوليصة في الداخل.",
+   "start": 112.4,
+   "end": 115.08
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Sigortayı aradın mı?",
+   "ar": "هل اتصلت بالتأمين؟",
+   "start": 115.43,
+   "end": 117.27
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Aradım. Kayıt açtılar.",
+   "ar": "اتصلت. فتحوا ملفاً.",
+   "start": 117.62,
+   "end": 119.7
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Ne sordular?",
+   "ar": "ماذا سألوا؟",
+   "start": 120.05,
+   "end": 121.45
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "Konum, plaka ve arızanın ne olduğu soruldu.",
+   "ar": "سألوا عن الموقع، واللوحة، ونوع العطل.",
+   "start": 121.8,
+   "end": 125.6
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "Çekici ne zaman geliyor?",
+   "ar": "متى تأتي سيارة السحب؟",
+   "start": 125.95,
+   "end": 128.19
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Kırk beş dakika içinde gelecekmiş.",
+   "ar": "قالوا إنها ستأتي خلال خمس وأربعين دقيقة.",
+   "start": 128.54,
+   "end": 131.06
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Kırk beş dakika uzun.",
+   "ar": "خمس وأربعون دقيقة طويلة.",
+   "start": 131.41,
+   "end": 133.65
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Uzun. Ama yapacak bir şey yok.",
+   "ar": "طويلة. لكن لا شيء يمكن فعله.",
+   "start": 134.0,
+   "end": 136.6
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Sen orada bekle. Ben su getiririm.",
+   "ar": "انتظر هناك. سأحضر ماءً.",
+   "start": 136.95,
+   "end": 139.75
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "Gerek yok. Arabada su var.",
+   "ar": "لا حاجة. في السيارة ماء.",
+   "start": 140.1,
+   "end": 142.34
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Tamam. Telefonunu şarjda tut.",
+   "ar": "حسناً. أبقِ هاتفك في الشحن.",
+   "start": 142.69,
+   "end": 145.17
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Tutuyorum. Şarj aleti arabada.",
+   "ar": "أبقيه. الشاحن في السيارة.",
+   "start": 145.52,
+   "end": 148.32
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 149.32,
+   "end": 152.36
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Motor çalışıyor ama araba gitmiyor.",
+   "ar": "المحرك يعمل لكن السيارة لا تسير.",
+   "start": 152.71,
+   "end": 155.95
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Bir daha: Motor çalışıyor ama araba gitmiyor.",
+   "ar": "مرة أخرى: المحرك يعمل لكن السيارة لا تسير.",
+   "start": 156.3,
+   "end": 162.06
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Dörtlüleri yaktım ve üçgeni koydum.",
+   "ar": "أشعلت الأضواء الرباعية ووضعت المثلث.",
+   "start": 162.41,
+   "end": 165.61
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Bir daha: Dörtlüleri yaktım ve üçgeni koydum.",
+   "ar": "مرة أخرى: أشعلت الأضواء الرباعية ووضعت المثلث.",
+   "start": 165.96,
+   "end": 170.24
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Yağ damlıyor, motoru hemen stop ettim.",
+   "ar": "الزيت يقطر، فأوقفت المحرك فوراً.",
+   "start": 170.59,
+   "end": 173.63
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Yağ damlıyor, motoru hemen stop ettim.",
+   "ar": "مرة أخرى: الزيت يقطر، فأوقفت المحرك فوراً.",
+   "start": 173.98,
+   "end": 178.5
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Sigorta şirketi kayıt açtı.",
+   "ar": "فتحت شركة التأمين ملفاً.",
+   "start": 178.85,
+   "end": 181.57
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Sigorta şirketi kayıt açtı.",
+   "ar": "مرة أخرى: فتحت شركة التأمين ملفاً.",
+   "start": 181.92,
+   "end": 185.72
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Konum, plaka ve arıza soruldu.",
+   "ar": "سُئل عن الموقع واللوحة والعطل.",
+   "start": 186.07,
+   "end": 189.31
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Konum, plaka ve arıza soruldu.",
+   "ar": "مرة أخرى: سُئل عن الموقع واللوحة والعطل.",
+   "start": 189.66,
+   "end": 194.26
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Çekici kırk beş dakika içinde gelecekmiş.",
+   "ar": "قالوا إن سيارة السحب ستأتي خلال خمس وأربعين دقيقة.",
+   "start": 194.61,
+   "end": 198.05
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Çekici kırk beş dakika içinde gelecekmiş.",
+   "ar": "مرة أخرى: قالوا إن سيارة السحب ستأتي خلال خمس وأربعين دقيقة.",
+   "start": 198.4,
+   "end": 202.8
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: çekici.",
+   "ar": "الجزء الثانية: سيارة السحب.",
+   "start": 203.8,
+   "end": 206.12
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Çekici geldi mi?",
+   "ar": "هل وصلت سيارة السحب؟",
+   "start": 206.47,
+   "end": 208.07
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "en": "Geldi. Yirmi dakika erken geldi.",
+   "ar": "وصلت. جاءت قبل الموعد بعشرين دقيقة.",
+   "start": 208.42,
+   "end": 211.54
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Şoför ne dedi?",
+   "ar": "ماذا قال السائق؟",
+   "start": 211.89,
+   "end": 213.45
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "«Bu araba buradan gitmez» dedi.",
+   "ar": "قال: «هذه السيارة لن تسير من هنا».",
+   "start": 213.8,
+   "end": 216.48
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Sorunu anladı mı?",
+   "ar": "هل فهم المشكلة؟",
+   "start": 216.83,
+   "end": 218.55
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Anladı. «Yağ hortumu patlamış» dedi.",
+   "ar": "فهم. قال: «خرطوم الزيت انفجر».",
+   "start": 218.9,
+   "end": 222.42
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Bu büyük bir arıza mı?",
+   "ar": "هل هذا عطل كبير؟",
+   "start": 222.77,
+   "end": 224.73
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Büyük değil. Ama yolda tamir edilemez.",
+   "ar": "ليس كبيراً. لكنه لا يُصلح في الطريق.",
+   "start": 225.08,
+   "end": 228.48
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Nereye çekiyor?",
+   "ar": "إلى أين يسحبها؟",
+   "start": 228.83,
+   "end": 230.55
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "En yakın tamirciye. Beş kilometre.",
+   "ar": "إلى أقرب ميكانيكي. خمسة كيلومترات.",
+   "start": 230.9,
+   "end": 235.1
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Sen de onunla mı gidiyorsun?",
+   "ar": "هل تذهب معه أيضاً؟",
+   "start": 235.45,
+   "end": 237.65
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Evet. Arabada oturuyorum.",
+   "ar": "نعم. أجلس في السيارة.",
+   "start": 238.0,
+   "end": 240.2
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Tamirci ne zaman bakar?",
+   "ar": "متى ينظر الميكانيكي؟",
+   "start": 240.55,
+   "end": 243.15
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Bugün bakacak. Sıra varmış ama bekleyeceğim.",
+   "ar": "سينظر اليوم. قالوا إن هناك دوراً لكنني سأنتظر.",
+   "start": 243.5,
+   "end": 246.9
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Ustayla konuştun mu?",
+   "ar": "هل تحدثت مع الميكانيكي؟",
+   "start": 247.25,
+   "end": 249.09
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Konuştum. Adı Recep. Yirmi yıldır bu işi yapıyormuş.",
+   "ar": "تحدثت. اسمه رجب. يقال إنه يعمل في هذه المهنة منذ عشرين سنة.",
+   "start": 249.44,
+   "end": 253.32
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Ne sordu?",
+   "ar": "ماذا سأل؟",
+   "start": 253.67,
+   "end": 254.95
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "«Araba ne zamandır sizin?» diye sordu.",
+   "ar": "سأل: «منذ متى السيارة لكم؟».",
+   "start": 255.3,
+   "end": 258.22
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Sen ne dedin?",
+   "ar": "ماذا قلت؟",
+   "start": 258.57,
+   "end": 260.05
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "«Benim değil, komşunun» dedim.",
+   "ar": "قلت: «ليست لي، بل للجار».",
+   "start": 260.4,
+   "end": 263.08
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Usta buna ne dedi?",
+   "ar": "ماذا قال الميكانيكي على ذلك؟",
+   "start": 263.43,
+   "end": 265.19
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "«O zaman sahibini de aramalıyız» dedi.",
+   "ar": "قال: «إذن يجب أن نتصل بالمالك أيضاً».",
+   "start": 265.54,
+   "end": 268.42
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Haklı. Komşuyu aradın mı?",
+   "ar": "معه حق. هل اتصلت بالجار؟",
+   "start": 268.77,
+   "end": 271.09
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Aradım. «Tamir ettirin, parasını ben veririm» dedi.",
+   "ar": "اتصلت. قال: «أصلحوها، وسأدفع أنا».",
+   "start": 271.44,
+   "end": 275.24
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "İyi komşu.",
+   "ar": "جار طيب.",
+   "start": 275.59,
+   "end": 277.27
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "İyi. Ama ben de yardım etmeliyim.",
+   "ar": "طيب. لكن يجب أن أساعد أنا أيضاً.",
+   "start": 277.62,
+   "end": 280.46
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Nasıl?",
+   "ar": "كيف؟",
+   "start": 280.81,
+   "end": 282.01
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "En azından benzinini doldururum.",
+   "ar": "على الأقل أملأ خزانها.",
+   "start": 282.36,
+   "end": 284.76
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bu adil bir çözüm.",
+   "ar": "هذا حل عادل.",
+   "start": 285.11,
+   "end": 286.91
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Usta fiyatı söyledi mi?",
+   "ar": "هل قال الميكانيكي السعر؟",
+   "start": 287.26,
+   "end": 289.46
+  },
+  {
+   "n": 88,
+   "speaker": "Kerem",
+   "en": "Söyledi. Hortum ve işçilik dört yüz lira.",
+   "ar": "قال. الخرطوم والأجرة أربعمئة ليرة.",
+   "start": 289.81,
+   "end": 293.57
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Fazla değil.",
+   "ar": "ليس كثيراً.",
+   "start": 293.92,
+   "end": 295.32
+  },
+  {
+   "n": 90,
+   "speaker": "Kerem",
+   "en": "Fazla değil. Ama bugün bitmez.",
+   "ar": "ليس كثيراً. لكنها لن تنتهي اليوم.",
+   "start": 295.67,
+   "end": 298.55
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Parça mı gerekiyor?",
+   "ar": "هل تُحتاج قطعة؟",
+   "start": 298.9,
+   "end": 300.46
+  },
+  {
+   "n": 92,
+   "speaker": "Kerem",
+   "en": "Parça gerekiyor. Yarın sabah gelecekmiş.",
+   "ar": "تُحتاج قطعة. قالوا إنها ستصل صباح غد.",
+   "start": 300.81,
+   "end": 303.97
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "O zaman eve nasıl döneceksin?",
+   "ar": "إذن كيف ستعود إلى البيت؟",
+   "start": 304.32,
+   "end": 306.88
+  },
+  {
+   "n": 94,
+   "speaker": "Kerem",
+   "en": "Otobüsle. Durak iki yüz metre ileride.",
+   "ar": "بالحافلة. الموقف على بعد مئتي متر.",
+   "start": 307.23,
+   "end": 311.11
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Tamam. Ben seni durakta beklerim.",
+   "ar": "حسناً. سأنتظرك في الموقف.",
+   "start": 311.46,
+   "end": 314.42
+  },
+  {
+   "n": 96,
+   "speaker": "Kerem",
+   "en": "Gerek yok, geç olur.",
+   "ar": "لا حاجة، سيتأخر الوقت.",
+   "start": 314.77,
+   "end": 316.73
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Beklerim. Bugün senin günün değildi.",
+   "ar": "سأنتظر. اليوم لم يكن يومك.",
+   "start": 317.08,
+   "end": 320.32
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 321.32,
+   "end": 323.84
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Çekici yirmi dakika erken geldi.",
+   "ar": "وصلت سيارة السحب قبل الموعد بعشرين دقيقة.",
+   "start": 324.19,
+   "end": 327.35
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bir daha: Çekici yirmi dakika erken geldi.",
+   "ar": "مرة أخرى: وصلت سيارة السحب قبل الموعد بعشرين دقيقة.",
+   "start": 327.7,
+   "end": 332.1
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "«Yağ hortumu patlamış» dedi.",
+   "ar": "قال: «خرطوم الزيت انفجر».",
+   "start": 332.45,
+   "end": 335.01
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Bir daha: «Yağ hortumu patlamış» dedi.",
+   "ar": "مرة أخرى: قال: «خرطوم الزيت انفجر».",
+   "start": 335.36,
+   "end": 339.4
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "En yakın tamirciye çekildi.",
+   "ar": "سُحبت إلى أقرب ميكانيكي.",
+   "start": 339.75,
+   "end": 342.15
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: En yakın tamirciye çekildi.",
+   "ar": "مرة أخرى: سُحبت إلى أقرب ميكانيكي.",
+   "start": 342.5,
+   "end": 346.7
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Usta yirmi yıldır bu işi yapıyormuş.",
+   "ar": "يقال إن الميكانيكي يعمل في هذه المهنة منذ عشرين سنة.",
+   "start": 347.05,
+   "end": 350.05
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Usta yirmi yıldır bu işi yapıyormuş.",
+   "ar": "مرة أخرى: يقال إن الميكانيكي يعمل في هذه المهنة منذ عشرين سنة.",
+   "start": 350.4,
+   "end": 355.64
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Hortum ve işçilik dört yüz lira.",
+   "ar": "الخرطوم والأجرة أربعمئة ليرة.",
+   "start": 355.99,
+   "end": 358.31
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: Hortum ve işçilik dört yüz lira.",
+   "ar": "مرة أخرى: الخرطوم والأجرة أربعمئة ليرة.",
+   "start": 358.66,
+   "end": 362.94
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Parça yarın sabah gelecekmiş.",
+   "ar": "قالوا إن القطعة ستصل صباح غد.",
+   "start": 363.29,
+   "end": 365.93
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: Parça yarın sabah gelecekmiş.",
+   "ar": "مرة أخرى: قالوا إن القطعة ستصل صباح غد.",
+   "start": 366.28,
+   "end": 370.8
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: sonra.",
+   "ar": "الجزء الثالثة: بعد ذلك.",
+   "start": 371.8,
+   "end": 374.0
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Eve döndüğünde ne yaptın?",
+   "ar": "ماذا فعلت حين عدت إلى البيت؟",
+   "start": 374.35,
+   "end": 376.51
+  },
+  {
+   "n": 113,
+   "speaker": "Kerem",
+   "en": "Duş aldım, sonra yemeğe oturduk.",
+   "ar": "استحممت، ثم جلسنا إلى الطعام.",
+   "start": 376.86,
+   "end": 379.7
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bugünü nasıl anlatırsın?",
+   "ar": "كيف تصف يومك؟",
+   "start": 380.05,
+   "end": 382.29
+  },
+  {
+   "n": 115,
+   "speaker": "Kerem",
+   "en": "Uzun bir gündü. Ama öğreticiydi.",
+   "ar": "كان يوماً طويلاً. لكنه كان مفيداً.",
+   "start": 382.64,
+   "end": 386.32
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Ne öğrendin?",
+   "ar": "ماذا تعلمت؟",
+   "start": 386.67,
+   "end": 388.15
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Yolda kalmak dünyanın sonu değil.",
+   "ar": "التوقف في الطريق ليس نهاية العالم.",
+   "start": 388.5,
+   "end": 391.18
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Başka?",
+   "ar": "ماذا أيضاً؟",
+   "start": 391.53,
+   "end": 392.65
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Üçgeni koymak hayat kurtarıyor.",
+   "ar": "وضع المثلث ينقذ الحياة.",
+   "start": 393.0,
+   "end": 395.84
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bunu nereden biliyorsun?",
+   "ar": "من أين تعرف هذا؟",
+   "start": 396.19,
+   "end": 398.39
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Bir kamyon hızlı geçti. Üçgen olmasaydı tehlike büyüktü.",
+   "ar": "مرّت شاحنة مسرعة. لو لم يكن المثلث لكان الخطر كبيراً.",
+   "start": 398.74,
+   "end": 403.86
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "İyi ki koydun.",
+   "ar": "لحسن الحظ أنك وضعته.",
+   "start": 404.21,
+   "end": 405.77
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Bir de sigorta dosyasını arabada tutmak işe yaradı.",
+   "ar": "وأيضاً الاحتفاظ بملف التأمين في السيارة أفاد.",
+   "start": 406.12,
+   "end": 409.56
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Dosya olmasaydı ne yapardın?",
+   "ar": "لو لم يكن الملف ماذا كنت ستفعل؟",
+   "start": 409.91,
+   "end": 412.71
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Telefonla arardım ama numarayı bulmak uzun sürerdi.",
+   "ar": "كنت سأتصل بالهاتف لكن إيجاد الرقم كان سيأخذ وقتاً.",
+   "start": 413.06,
+   "end": 417.38
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Demek hazırlık önemli.",
+   "ar": "إذن الاستعداد مهم.",
+   "start": 417.73,
+   "end": 419.85
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Önemli. Ama her şeyi önceden düşünemiyorsun.",
+   "ar": "مهم. لكن لا يمكنك التفكير في كل شيء مسبقاً.",
+   "start": 420.2,
+   "end": 424.0
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Doğru. O zaman sakin kalmak gerekiyor.",
+   "ar": "صحيح. إذن يجب البقاء هادئاً.",
+   "start": 424.35,
+   "end": 427.59
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Sakin kaldım. Panik yapmadım.",
+   "ar": "بقيت هادئاً. لم أُصب بالذعر.",
+   "start": 427.94,
+   "end": 430.82
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Yarın ne yapacaksın?",
+   "ar": "ماذا ستفعل غداً؟",
+   "start": 431.17,
+   "end": 433.01
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "Sabah ustayı arayacağım. Sonra arabayı alacağım.",
+   "ar": "سأتصل بالميكانيكي صباحاً. ثم آخذ السيارة.",
+   "start": 433.36,
+   "end": 437.64
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Komşuya haber verdin mi?",
+   "ar": "هل أخبرت الجار؟",
+   "start": 437.99,
+   "end": 440.23
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Verdim. «Yarın akşam getiririm» dedim.",
+   "ar": "أخبرت. قلت: «سأعيدها غداً مساءً».",
+   "start": 440.58,
+   "end": 444.1
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Bugün için üzgün müsün?",
+   "ar": "هل أنت حزين على اليوم؟",
+   "start": 444.45,
+   "end": 446.45
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Üzgün değilim. Yorgunum.",
+   "ar": "لست حزيناً. أنا متعب.",
+   "start": 446.8,
+   "end": 449.2
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "O zaman erken yat.",
+   "ar": "إذن نم مبكراً.",
+   "start": 449.55,
+   "end": 451.71
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Yatacağım. Ama önce yarınki listeyi yazayım.",
+   "ar": "سأنام. لكن أولاً أكتب قائمة الغد.",
+   "start": 452.06,
+   "end": 455.42
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Ne var listede?",
+   "ar": "ماذا في القائمة؟",
+   "start": 455.77,
+   "end": 457.25
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "en": "Ustayı ara, parayı hazırla, arabayı al, benzin doldur.",
+   "ar": "اتصل بالميكانيكي، وجهّز المال، وخذ السيارة، واملأ البنزين.",
+   "start": 457.6,
+   "end": 462.92
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Dört iş.",
+   "ar": "أربعة أعمال.",
+   "start": 463.27,
+   "end": 464.59
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "en": "Dört iş. Ama hepsi yapılabilir.",
+   "ar": "أربعة أعمال. لكن كلها ممكنة.",
+   "start": 464.94,
+   "end": 468.06
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Yarın akşam anlatırsın.",
+   "ar": "ستحكي لي مساء الغد.",
+   "start": 468.41,
+   "end": 470.33
+  },
+  {
+   "n": 143,
+   "speaker": "Kerem",
+   "en": "Anlatırım. Umarım iyi haberlerle.",
+   "ar": "سأحكي. آمل أن بأخبار جيدة.",
+   "start": 470.68,
+   "end": 473.44
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 474.44,
+   "end": 477.0
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "Üçgeni koymak hayat kurtarıyor.",
+   "ar": "وضع المثلث ينقذ الحياة.",
+   "start": 477.35,
+   "end": 480.47
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Bir daha: Üçgeni koymak hayat kurtarıyor.",
+   "ar": "مرة أخرى: وضع المثلث ينقذ الحياة.",
+   "start": 480.82,
+   "end": 484.74
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Sigorta dosyasını arabada tutmak işe yaradı.",
+   "ar": "الاحتفاظ بملف التأمين في السيارة أفاد.",
+   "start": 485.09,
+   "end": 488.61
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Bir daha: Sigorta dosyasını arabada tutmak işe yaradı.",
+   "ar": "مرة أخرى: الاحتفاظ بملف التأمين في السيارة أفاد.",
+   "start": 488.96,
+   "end": 493.84
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Her şeyi önceden düşünemiyorsun.",
+   "ar": "لا يمكنك التفكير في كل شيء مسبقاً.",
+   "start": 494.19,
+   "end": 496.87
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Bir daha: Her şeyi önceden düşünemiyorsun.",
+   "ar": "مرة أخرى: لا يمكنك التفكير في كل شيء مسبقاً.",
+   "start": 497.22,
+   "end": 501.22
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "O zaman sakin kalmak gerekiyor.",
+   "ar": "إذن يجب البقاء هادئاً.",
+   "start": 501.57,
+   "end": 504.33
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Bir daha: O zaman sakin kalmak gerekiyor.",
+   "ar": "مرة أخرى: إذن يجب البقاء هادئاً.",
+   "start": 504.68,
+   "end": 508.56
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Ustayı ara, parayı hazırla, arabayı al, benzin doldur.",
+   "ar": "اتصل بالميكانيكي، وجهّز المال، وخذ السيارة، واملأ البنزين.",
+   "start": 508.91,
+   "end": 514.03
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bir daha: Ustayı ara, parayı hazırla, arabayı al, benzin doldur.",
+   "ar": "مرة أخرى: اتصل بالميكانيكي، وجهّز المال، وخذ السيارة، واملأ البنزين.",
+   "start": 514.38,
+   "end": 520.86
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Umarım iyi haberlerle anlatırım.",
+   "ar": "آمل أن أحكي بأخبار جيدة.",
+   "start": 521.21,
+   "end": 524.13
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Bir daha: Umarım iyi haberlerle anlatırım.",
+   "ar": "مرة أخرى: آمل أن أحكي بأخبار جيدة.",
+   "start": 524.48,
+   "end": 528.12
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 529.12,
+   "end": 530.88
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "arıza: bir şeyin bozulması.",
+   "ar": "العطل: تعطل شيء.",
+   "start": 531.23,
+   "end": 534.23
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "çekici: bozuk aracı götüren araç.",
+   "ar": "سيارة السحب: المركبة التي تنقل المعطلة.",
+   "start": 534.58,
+   "end": 538.7
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "hortum: sıvı taşıyan boru.",
+   "ar": "الخرطوم: الأنبوب الذي ينقل السائل.",
+   "start": 539.05,
+   "end": 541.89
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "tamirci: bozuk şeyi onaran kişi.",
+   "ar": "الميكانيكي: من يصلح المعطوب.",
+   "start": 542.24,
+   "end": 545.28
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "işçilik: iş yapmanın ücreti.",
+   "ar": "الأجرة: ثمن أداء العمل.",
+   "start": 545.63,
+   "end": 548.71
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "poliçe: sigorta belgesi.",
+   "ar": "البوليصة: وثيقة التأمين.",
+   "start": 549.06,
+   "end": 551.86
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "bariyer: yolun kenarındaki engel.",
+   "ar": "الحاجز: السد على حافة الطريق.",
+   "start": 552.21,
+   "end": 555.45
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "plaka: aracın numarası.",
+   "ar": "اللوحة: رقم المركبة.",
+   "start": 555.8,
+   "end": 558.56
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 559.56,
+   "end": 564.2
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Motor çalışıyor ama araba gitmiyor.",
+   "ar": "كرّروا: المحرك يعمل لكن السيارة لا تسير.",
+   "start": 568.2,
+   "end": 573.2
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Dörtlüleri yaktım ve üçgeni koydum.",
+   "ar": "كرّروا: أشعلت الأضواء الرباعية ووضعت المثلث.",
+   "start": 577.2,
+   "end": 581.92
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yağ damlıyor, motoru hemen stop ettim.",
+   "ar": "كرّروا: الزيت يقطر، فأوقفت المحرك فوراً.",
+   "start": 585.92,
+   "end": 590.72
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sigorta şirketi kayıt açtı.",
+   "ar": "كرّروا: فتحت شركة التأمين ملفاً.",
+   "start": 594.72,
+   "end": 599.16
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Çekici kırk beş dakika içinde gelecekmiş.",
+   "ar": "كرّروا: قالوا إن سيارة السحب ستأتي خلال خمس وأربعين دقيقة.",
+   "start": 603.16,
+   "end": 608.24
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Tekrar edin: «Yağ hortumu patlamış» dedi.",
+   "ar": "كرّروا: قال: «خرطوم الزيت انفجر».",
+   "start": 612.24,
+   "end": 616.16
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Hortum ve işçilik dört yüz lira.",
+   "ar": "كرّروا: الخرطوم والأجرة أربعمئة ليرة.",
+   "start": 620.16,
+   "end": 624.36
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Üçgeni koymak hayat kurtarıyor.",
+   "ar": "كرّروا: وضع المثلث ينقذ الحياة.",
+   "start": 628.36,
+   "end": 632.52
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Her şeyi önceden düşünemiyorsun.",
+   "ar": "كرّروا: لا يمكنك التفكير في كل شيء مسبقاً.",
+   "start": 636.52,
+   "end": 640.96
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "Tekrar edin: O zaman sakin kalmak gerekiyor.",
+   "ar": "كرّروا: إذن يجب البقاء هادئاً.",
+   "start": 644.96,
+   "end": 649.4
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 650.4,
+   "end": 654.04
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Araba nerede bozuldu?",
+   "ar": "أين تعطلت السيارة؟",
+   "start": 654.39,
+   "end": 656.39
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Cevap: şehir çıkışında, benzinlikten iki yüz metre sonra bozuldu.",
+   "ar": "الجواب: عند مخرج المدينة، بعد محطة البنزين بمئتي متر.",
+   "start": 656.74,
+   "end": 662.26
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Kerem ilk ne yaptı?",
+   "ar": "ماذا فعل كريم أولاً؟",
+   "start": 662.61,
+   "end": 665.41
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Cevap: dörtlüleri yaktı ve üçgeni koydu.",
+   "ar": "الجواب: أشعل الأضواء الرباعية ووضع المثلث.",
+   "start": 665.76,
+   "end": 669.88
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Arıza neymiş?",
+   "ar": "ما كان العطل؟",
+   "start": 670.23,
+   "end": 671.91
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Cevap: yağ hortumu patlamış.",
+   "ar": "الجواب: انفجر خرطوم الزيت.",
+   "start": 672.26,
+   "end": 675.06
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Usta ne kadar istedi?",
+   "ar": "كم طلب الميكانيكي؟",
+   "start": 675.41,
+   "end": 677.53
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Cevap: hortum ve işçilik için dört yüz lira istedi.",
+   "ar": "الجواب: طلب أربعمئة ليرة للخرطوم والأجرة.",
+   "start": 677.88,
+   "end": 682.44
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Parça ne zaman gelecek?",
+   "ar": "متى ستصل القطعة؟",
+   "start": 682.79,
+   "end": 684.87
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Cevap: yarın sabah gelecekmiş.",
+   "ar": "الجواب: قالوا إنها ستصل صباح غد.",
+   "start": 685.22,
+   "end": 688.1
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 689.1,
+   "end": 691.62
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bir arızayı telefonda anlatın. Üç bilgi verin. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: اشرحوا عطلاً في الهاتف. أعطوا ثلاث معلومات. الآن دوركم.",
+   "start": 697.62,
+   "end": 705.02
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: bir ustanın sözünü aktarın. «...mış» kalıbını kullanın. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: انقلوا كلام ميكانيكي بصيغة النقل. الآن دوركم.",
+   "start": 711.02,
+   "end": 718.02
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: bir günü üç cümleyle özetleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: لخصوا يوماً في ثلاث جمل. الآن دوركم.",
+   "start": 724.02,
+   "end": 730.14
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: yarın için dört işlik bir liste yapın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: اكتبوا قائمة بأربعة أعمال للغد. الآن دوركم.",
+   "start": 736.14,
+   "end": 743.34
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Bugün «Yolda Kaldık» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «توقفنا في الطريق».",
+   "start": 743.69,
+   "end": 747.01
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Araba bozuldu, çekici geldi, usta parçayı bekliyor.",
+   "ar": "تعطلت السيارة، ووصلت سيارة السحب، والميكانيكي ينتظر القطعة.",
+   "start": 747.36,
+   "end": 752.36
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Hazırlık işi kolaylaştırır, sakinlik ise doğru karar aldırır.",
+   "ar": "الاستعداد يسهّل العمل، والهدوء يجعل القرار صحيحاً.",
+   "start": 752.71,
+   "end": 757.79
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Yarın araba tamir edilecek ve bir yolculuk planlanacak.",
+   "ar": "غداً ستُصلح السيارة وستُخطط رحلة.",
+   "start": 758.14,
+   "end": 763.02
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Kerem ve Elif denize gitmeye karar veriyor.",
+   "ar": "في الحلقة القادمة يقرر كريم وإليف الذهاب إلى البحر.",
+   "start": 763.37,
+   "end": 767.97
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, üçüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الأول.",
+   "start": 768.32,
+   "end": 772.68
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 773.03,
+   "end": 776.99
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 777.34,
+   "end": 783.86
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 784.21,
+   "end": 788.33
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 788.68,
+   "end": 793.36
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 793.71,
+   "end": 799.03
+  },
+  {
+   "n": 204,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 799.38,
+   "end": 803.1
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 803.45,
+   "end": 806.69
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "7af48e3a",
+  "prefix": "tr-b1-ep10"
+ }
+}
