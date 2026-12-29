@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep07",
+ "order": 7,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Otoyolda",
+ "titleAr": "على الطريق السريع",
+ "durationSeconds": 794.09,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18409246,
+   "sha256": "ffee47efe22297220f904d0bc0f88783a8dc76843b983faabdb287008381bdea"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12696344,
+   "sha256": "7169ba1f82b8a83fed86eb0a7a78c2660f1803dbb102be75755581ad08fe022f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10164502,
+   "sha256": "f9232b3e65d12fb52fcf57c6e5e2b6b4793f47a0543e12e9806b42de022d782f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "8a7606f7",
+  "prefix": "tr-b1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 18285,
+ "arVttSha256": "192002ea0b6d19cceed6a000025a3678ee9bf0b6d1055baeb699b2a93df0ac57",
+ "arabicLatinLines": []
+}
