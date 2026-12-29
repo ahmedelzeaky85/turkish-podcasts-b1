@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep18",
+ "order": 18,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Evde",
+ "titleAr": "في البيت",
+ "durationSeconds": 815.83,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18950328,
+   "sha256": "058885c515cf43df34a6c43c894f9efbbb723d013f05247af3b1c57f5aa8df01"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13028732,
+   "sha256": "42fda00151aca6928fd5d62713582e9d2b694332825034e77a0b6843b2813825"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10457076,
+   "sha256": "6beb2272cd840f54c984a116b2ee5ec711caf641a90f85478a1cf46181d7b41e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 203,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "4a37d5ae",
+  "prefix": "tr-b1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 18178,
+ "arVttSha256": "29218be08a792ece103ac469735b4f9ac6fe7bf4bdea098a1abb80eeed2a75ae",
+ "arabicLatinLines": []
+}
