@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep16",
+ "order": 16,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Doğum Günü",
+ "titleAr": "عيد الميلاد",
+ "durationSeconds": 851.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20115022,
+   "sha256": "42c848c84e3d6d0b077760235ecf468b93048053a14d125d3eebe45b5e37be5f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13704049,
+   "sha256": "bffe1f21a4f8faa12bba92130f9406bd60f7f34494af8fe1932b663f3f5eca5e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10946807,
+   "sha256": "4381dfc2cbe397919fdf225a9ba4008c16211deecd2425a8831b356b3b692a11"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 208,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "9b0dc095",
+  "prefix": "tr-b1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 19186,
+ "arVttSha256": "1d838691600b78b042ca52c9f9f7e3b7a31b40a0ada069316e1d56fb860d699d",
+ "arabicLatinLines": []
+}
