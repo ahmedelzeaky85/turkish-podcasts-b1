@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep20",
+ "order": 20,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Bir Yıl",
+ "titleAr": "سنة واحدة",
+ "durationSeconds": 815.12,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18781486,
+   "sha256": "1b72e26559d564200e99812209c911d25c9e065456d46cdf62eb9cda054e6a34"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12911237,
+   "sha256": "6ad7fee850cc181c70590e217b87cf346b13a947bf61eaa86288449756c1c7b9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10363650,
+   "sha256": "d944927051b7dc2565c3cb82d8a9296a8767fbec13daecad60367a8f492f5ffd"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 203,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "1277db5d",
+  "prefix": "tr-b1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 17757,
+ "arVttSha256": "84ac3760ba2cb57e29cd906a0928b6a9f59f95c2da917200dc34825313cd86e8",
+ "arabicLatinLines": []
+}
