@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep19",
+ "order": 19,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Sürpriz",
+ "titleAr": "المفاجأة",
+ "durationSeconds": 856.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20133287,
+   "sha256": "b2e1594a757eda2a613cdc0d8411d1a75ca3892b6f9f6833541daa62465965d1"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13729047,
+   "sha256": "550b6703ab147a0cfcbd4e5e0b37630c22d9204c877be80b234fcfa81b9b30b0"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11000751,
+   "sha256": "ea0821e25e0eacd677315f8518bbaefe1381638f6615ddba2af2cbaeae048415"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 211,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 211,
+  "ver": "4031eabd",
+  "prefix": "tr-b1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 18993,
+ "arVttSha256": "9dbe8ab4fe0ee3e6dc72b0cce4196273c96baf8225061424e3ede84535b258ec",
+ "arabicLatinLines": []
+}
