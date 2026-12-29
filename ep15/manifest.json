@@ -1,0 +1,41 @@
+{
+ "id": "tr-b1-ep15",
+ "order": 15,
+ "level": "B1",
+ "language": "tr",
+ "titleEn": "Sınıf Gezisi",
+ "titleAr": "الرحلة الصفية",
+ "durationSeconds": 881.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20841444,
+   "sha256": "03caf29705a1ec5522c6ba0f6cb68055165899a4a153f97bc95dc4392da47a65"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14290747,
+   "sha256": "889e506a35066519dac5f82b3580f1b5f3398a1e0eea121d41cd6d4b60bc32af"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11390958,
+   "sha256": "e20c817880f733634b6fc45b7c13cfc3e910fe3ac6702bbf2ad5aee814a737fd"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 216,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 216,
+  "ver": "4b5fa0ef",
+  "prefix": "tr-b1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 20486,
+ "arVttSha256": "3f645132a6f2a07e9b901b36378f7be97d9341a26cb86a74cc4e28286117e52c",
+ "arabicLatinLines": []
+}
